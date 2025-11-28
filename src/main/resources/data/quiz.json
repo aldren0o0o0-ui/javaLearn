@@ -1,0 +1,940 @@
+{
+  "quiz": [
+    {
+      "id": 1,
+      "title": "Java Fundamentals Quiz",
+      "description": "Test your knowledge in java fundamentals",
+      "questions": [
+        {
+          "id": 1,
+          "type": "multiple_choice",
+          "question": "Which company originally developed Java?",
+          "choices": ["Oracle", "Microsoft", "Sun Microsystems", "IBM"],
+          "answer": "Sun Microsystems"
+        },
+        {
+          "id": 2,
+          "type": "multiple_choice",
+          "question": "Who is known as the father of Java?",
+          "choices": ["Dennis Ritchie", "James Gosling", "Guido van Rossum", "Bjarne Stroustrup"],
+          "answer": "James Gosling"
+        },
+        {
+          "id": 3,
+          "type": "multiple_choice",
+          "question": "What does WORA stand for?",
+          "choices": [
+            "Write Or Run Anywhere",
+            "Write Once, Run Anywhere",
+            "Write Once, Read Anywhere",
+            "Write Over Reset Application"
+          ],
+          "answer": "Write Once, Run Anywhere"
+        },
+        {
+          "id": 4,
+          "type": "multiple_choice",
+          "question": "What is the correct entry point method in Java?",
+          "choices": [
+            "public static void start(String[] args)",
+            "public static void main(String[] args)",
+            "void main()",
+            "public void main(String args)"
+          ],
+          "answer": "public static void main(String[] args)"
+        },
+        {
+          "id": 5,
+          "type": "multiple_choice",
+          "question": "Which Java feature provides platform independence?",
+          "choices": ["OOP", "Garbage Collection", "Multithreading", "JVM & Bytecode"],
+          "answer": "JVM & Bytecode"
+        },
+        {
+          "id": 6,
+          "type": "multiple_choice",
+          "question": "Which method prints on a new line?",
+          "choices": ["print()", "println()", "echo()", "show()"],
+          "answer": "println()"
+        },
+        {
+          "id": 7,
+          "type": "multiple_choice",
+          "question": "Which one is a single-line comment in Java?",
+          "choices": ["# comment", "<!-- comment -->", "// comment", "/* comment */"],
+          "answer": "// comment"
+        },
+        {
+          "id": 8,
+          "type": "multiple_choice",
+          "question": "Which data type stores whole numbers?",
+          "choices": ["float", "char", "String", "int"],
+          "answer": "int"
+        },
+        {
+          "id": 9,
+          "type": "code_output",
+          "question": "What is the output of the following code?",
+          "code": "System.out.print(\"Hello\");\nSystem.out.print(\"World\");",
+          "choices": ["Hello", "World", "HelloWorld", "Hello World"],
+          "answer": "HelloWorld",
+          "expected_output": "HelloWorld"
+        },
+
+        {
+          "id": 10,
+          "type": "multiple_choice",
+          "question": "Which keyword makes a variable constant?",
+          "choices": ["static", "var", "final", "const"],
+          "answer": "final"
+        },
+
+        {
+          "id": 11,
+          "type": "multiple_choice",
+          "question": "What is the correct way to declare a variable?",
+          "choices": [
+            "name String = \"John\";",
+            "String name = \"John\";",
+            "String = \"John\" name;",
+            "declare String name = \"John\";"
+          ],
+          "answer": "String name = \"John\";"
+        },
+
+        {
+          "id": 12,
+          "type": "multiple_choice",
+          "question": "Which of the following is NOT a primitive data type?",
+          "choices": ["int", "boolean", "float", "String"],
+          "answer": "String"
+        },
+
+        {
+          "id": 13,
+          "type": "multiple_choice",
+          "question": "Which type of casting requires manual conversion?",
+          "choices": ["Widening", "Narrowing", "Auto Casting", "Implicit Casting"],
+          "answer": "Narrowing"
+        },
+
+        {
+          "id": 14,
+          "type": "multiple_choice",
+          "question": "Which is the correct char literal?",
+          "choices": ["\"A\"", "'A'", "A", "(\"A\")"],
+          "answer": "'A'"
+        },
+
+        {
+          "id": 15,
+          "type": "code_output",
+          "question": "What is the output of this code?",
+          "code": "char c = 65;\nSystem.out.println(c);",
+          "choices": ["65", "A", "Error", "ASCII"],
+          "answer": "A",
+          "expected_output": "A"
+        },
+
+        {
+          "id": 16,
+          "type": "multiple_choice",
+          "question": "What happens if text is printed without quotation marks?",
+          "choices": ["Runs normally", "Becomes a number", "Compilation error", "Prints nothing"],
+          "answer": "Compilation error"
+        },
+
+        {
+          "id": 17,
+          "type": "multiple_choice",
+          "question": "Why are comments used?",
+          "choices": ["Speed up code", "Prevent errors", "Improve code readability", "Reduce memory use"],
+          "answer": "Improve code readability"
+        },
+
+        {
+          "id": 18,
+          "type": "multiple_choice",
+          "question": "Which statement is TRUE about variables?",
+          "choices": [
+            "Variables can change type anytime",
+            "Variables must have a declared type",
+            "Java detects type automatically",
+            "Variable names must be numbers"
+          ],
+          "answer": "Variables must have a declared type"
+        },
+
+        {
+          "id": 19,
+          "type": "multiple_choice",
+          "question": "Which is the correct widening casting order?",
+          "choices": [
+            "double → float → int",
+            "byte → short → int → long → float → double",
+            "double → int → long",
+            "short → byte → int → double"
+          ],
+          "answer": "byte → short → int → long → float → double"
+        },
+
+        {
+          "id": 20,
+          "type": "code_output",
+          "question": "What is the output of this Java program?",
+          "code": "int x = 5;\nx = 10;\nSystem.out.println(x);",
+          "choices": ["5", "10", "Error", "15"],
+          "answer": "10",
+          "expected_output": "10"
+        },
+            {
+              "id": 21,
+              "question": "What values can a boolean variable store in Java?",
+              "choices": ["0 or 1", "yes or no", "true or false", "on or off"],
+              "answer": "true or false"
+            },
+            {
+              "id": 22,
+              "question": "Which keyword is used to declare a boolean variable in Java?",
+              "choices": ["bool", "boolean", "BooleanType", "logic"],
+              "answer": "boolean"
+            },
+            {
+              "id": 23,
+              "question": "What will this code output?\n\nboolean isFun = true;\nSystem.out.println(isFun);",
+              "choices": ["yes", "1", "true", "fun"],
+              "answer": "true"
+            },
+            {
+              "id": 24,
+              "question": "A boolean expression always returns ______.",
+              "choices": ["numbers", "text", "true or false", "decimals"],
+              "answer": "true or false"
+            },
+            {
+              "id": 25,
+              "question": "What is the result of: System.out.println(5 > 10);",
+              "choices": ["5", "10", "true", "false"],
+              "answer": "false"
+            },
+            {
+              "id": 26,
+              "question": "In an if statement, the condition must return a ______.",
+              "choices": ["string", "boolean", "number", "class"],
+              "answer": "boolean"
+            },
+            {
+              "id": 27,
+              "question": "What will this code print?\n\nint x = 20, y = 18;\nif (x > y) {\n   System.out.println(\"x is greater\");\n}",
+              "choices": ["Nothing", "x is greater", "false", "Error"],
+              "answer": "x is greater"
+            },
+            {
+              "id": 28,
+              "question": "What keyword executes when the if condition is false?",
+              "choices": ["else", "false", "next", "default"],
+              "answer": "else"
+            },
+            {
+              "id": 29,
+              "question": "What will run when both condition1 and condition2 are false in an if → else if → else chain?",
+              "choices": ["if", "else if", "else", "break"],
+              "answer": "else"
+            },
+            {
+              "id": 30,
+              "question": "What operator represents “NOT” in Java?",
+              "choices": ["&", "!", "||", "!="],
+              "answer": "!"
+            },
+            {
+              "id": 31,
+              "question": "What operator means “AND” in Java?",
+              "choices": ["&&", "||", "!", "&"],
+              "answer": "&&"
+            },
+            {
+              "id": 32,
+              "question": "What does this code print?\n\nint day = 3;\nswitch (day) {\n   case 3:\n      System.out.println(\"Wednesday\");\n}",
+              "choices": ["Monday", "Tuesday", "Wednesday", "Error"],
+              "answer": "Wednesday"
+            },
+            {
+              "id": 33,
+              "question": "What does the break keyword do in a switch block?",
+              "choices": ["Repeats the case", "Stops running the switch", "Ends the program", "Skips default"],
+              "answer": "Stops running the switch"
+            },
+            {
+              "id": 34,
+              "question": "Which keyword runs when no case matches in a switch?",
+              "choices": ["end", "else", "final", "default"],
+              "answer": "default"
+            },
+            {
+              "id": 35,
+              "question": "Which is the correct syntax of a while loop?",
+              "choices": ["while {condition}", "while(condition) {}", "loop(condition)", "while: condition {}"],
+              "answer": "while(condition) {}"
+            },
+            {
+              "id": 36,
+              "question": "What is missing in this loop that causes infinite loop?\n\nint i = 0;\nwhile (i < 5) {\n   System.out.println(i);\n}",
+              "choices": ["condition", "System.out.println", "increment (i++)", "braces"],
+              "answer": "increment (i++)"
+            },
+            {
+              "id": 37,
+              "question": "What happens if a while loop’s condition is false at the beginning?",
+              "choices": ["It crashes", "It runs once", "It never runs", "It prints false"],
+              "answer": "It never runs"
+            },
+            {
+              "id": 38,
+              "question": "What will this code output?\n\nint i = 10;\nwhile (i < 5) {\n   System.out.println(\"Hello\");\n}",
+              "choices": ["Hello", "Hello printed 10 times", "Error", "Nothing"],
+              "answer": "Nothing"
+            },
+            {
+              "id": 39,
+              "question": "What is the purpose of loops in Java?",
+              "choices": ["To slow the program", "To repeat code multiple times", "To create new variables", "To delete data"],
+              "answer": "To repeat code multiple times"
+            },
+            {
+              "id": 40,
+              "question": "A nested if is ______.",
+              "choices": ["an if inside another if", "if + switch", "a loop inside a loop", "a method inside if"],
+              "answer": "an if inside another if"
+            }
+      ]
+    },
+
+    {
+      "id": 2,
+      "title": "Java Methods",
+      "description": "Method test",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What is a method in Java?",
+          "choices": [
+            "A variable",
+            "A block of code that runs when called",
+            "A class",
+            "A loop"
+          ],
+          "answer": "A block of code that runs when called"
+        },
+        {
+          "id": 2,
+          "question": "Which keyword indicates that a method does not return a value?",
+          "choices": ["void", "int", "return", "static"],
+          "answer": "void"
+        },
+        {
+          "id": 3,
+          "question": "Where must a method be declared?",
+          "choices": ["Outside any class", "Inside a class", "Inside main only", "Inside an interface only"],
+          "answer": "Inside a class"
+        },
+        {
+          "id": 4,
+          "question": "How do you call a method named myMethod?",
+          "choices": ["myMethod;", "call myMethod();", "myMethod();", "method.myMethod()"],
+          "answer": "myMethod();"
+        },
+        {
+          "id": 5,
+          "question": "What does 'static' mean in a method declaration?",
+          "choices": [
+            "Method belongs to the class, not an object",
+            "Method cannot be changed",
+            "Method must return a value",
+            "Method is private"
+          ],
+          "answer": "Method belongs to the class, not an object"
+        },
+        {
+          "id": 6,
+          "question": "What is the purpose of method parameters?",
+          "choices": [
+            "To store variables globally",
+            "To pass data into methods",
+            "To declare methods",
+            "To create loops"
+          ],
+          "answer": "To pass data into methods"
+        },
+        {
+          "id": 7,
+          "question": "In this method call: myMethod(\"Liam\"), what is \"Liam\"?",
+          "choices": ["Parameter", "Argument", "Variable", "Return value"],
+          "answer": "Argument"
+        },
+        {
+          "id": 8,
+          "question": "Can a method have multiple parameters?",
+          "choices": ["Yes, separated by commas", "No, only one", "Yes, separated by semicolons", "Only objects"],
+          "answer": "Yes, separated by commas"
+        },
+        {
+          "id": 9,
+          "question": "What happens if a method with multiple parameters is called with fewer arguments?",
+          "choices": [
+            "It works normally",
+            "The compiler throws an error",
+            "The method returns null",
+            "The method ignores missing arguments"
+          ],
+          "answer": "The compiler throws an error"
+        },
+        {
+          "id": 10,
+          "question": "What keyword is used to return a value from a method?",
+          "choices": ["void", "return", "yield", "static"],
+          "answer": "return"
+        },
+        {
+          "id": 11,
+          "question": "Which of these is a valid method overloading example?",
+          "choices": [
+            "void add(int x) and void add(int x, int y)",
+            "int add(int x) and int add(int x)",
+            "void add() and int add()",
+            "int add() and void subtract()"
+          ],
+          "answer": "void add(int x) and void add(int x, int y)"
+        },
+        {
+          "id": 12,
+          "question": "What is method overloading?",
+          "choices": [
+            "Creating methods with the same name but different parameters",
+            "Using one method inside another",
+            "Methods returning different types",
+            "Methods inside loops"
+          ],
+          "answer": "Creating methods with the same name but different parameters"
+        },
+        {
+          "id": 13,
+          "question": "Which scope does a variable inside a method have?",
+          "choices": ["Class scope", "Method scope", "Global scope", "Block scope only"],
+          "answer": "Method scope"
+        },
+        {
+          "id": 14,
+          "question": "Where is a class variable accessible?",
+          "choices": [
+            "Only inside main",
+            "Only inside the method it's declared in",
+            "Inside all methods of the class",
+            "Outside the class"
+          ],
+          "answer": "Inside all methods of the class"
+        },
+        {
+          "id": 15,
+          "question": "What is block scope?",
+          "choices": [
+            "Variables inside curly braces are only accessible there",
+            "Variables outside methods",
+            "Variables shared across classes",
+            "Static variables"
+          ],
+          "answer": "Variables inside curly braces are only accessible there"
+        },
+        {
+          "id": 16,
+          "question": "Variables declared inside a for loop header exist where?",
+          "choices": [
+            "Only inside the loop",
+            "Everywhere in the method",
+            "Only in main",
+            "Globally"
+          ],
+          "answer": "Only inside the loop"
+        },
+        {
+          "id": 17,
+          "question": "What is recursion?",
+          "choices": [
+            "Method calling itself",
+            "Loop inside method",
+            "Overloaded method",
+            "Method returning void"
+          ],
+          "answer": "Method calling itself"
+        },
+        {
+          "id": 18,
+          "question": "What is a halting condition in recursion?",
+          "choices": [
+            "When recursion stops calling itself",
+            "Method declaration",
+            "Return value type",
+            "Variable initialization"
+          ],
+          "answer": "When recursion stops calling itself"
+        },
+        {
+          "id": 19,
+          "question": "What will happen if recursion has no halting condition?",
+          "choices": [
+            "Program runs normally",
+            "Infinite recursion and possible stack overflow",
+            "Recursion converts to loop",
+            "Returns zero"
+          ],
+          "answer": "Infinite recursion and possible stack overflow"
+        },
+        {
+          "id": 20,
+          "question": "Which method call correctly passes two parameters?",
+          "choices": ["myMethod(5);", "myMethod(5, \"Liam\");", "myMethod();", "myMethod(\"Liam\")"],
+          "answer": "myMethod(5, \"Liam\");"
+        },
+        {
+          "id": 21,
+          "question": "Can a method return different types of data?",
+          "choices": ["Yes, automatically", "No, it must match return type", "Yes, using void", "Only int and double"],
+          "answer": "No, it must match return type"
+        },
+        {
+          "id": 22,
+          "question": "What does 'void' indicate in a method?",
+          "choices": ["Method returns nothing", "Method returns int", "Method returns String", "Method returns boolean"],
+          "answer": "Method returns nothing"
+        },
+        {
+          "id": 23,
+          "question": "Why use methods?",
+          "choices": [
+            "To reduce code repetition",
+            "To create new variables",
+            "To write loops",
+            "To define classes only"
+          ],
+          "answer": "To reduce code repetition"
+        },
+        {
+          "id": 24,
+          "question": "Which of the following is true about recursion?",
+          "choices": [
+            "It always needs loops",
+            "It simplifies complex problems into smaller ones",
+            "It cannot return values",
+            "It works only with integers"
+          ],
+          "answer": "It simplifies complex problems into smaller ones"
+        },
+        {
+          "id": 25,
+          "question": "Which statement is correct about method parameters?",
+          "choices": [
+            "Parameters are optional",
+            "Parameters act as local variables inside the method",
+            "Parameters must be int",
+            "Parameters are global"
+          ],
+          "answer": "Parameters act as local variables inside the method"
+        },
+        {
+          "id": 26,
+          "question": "Which of the following is an example of method overloading?",
+          "choices": [
+            "void print(int x) and void print(double y)",
+            "void print(int x) and int print(int y)",
+            "void print(int x) and void print(int x)",
+            "void print() and void display()"
+          ],
+          "answer": "void print(int x) and void print(double y)"
+        },
+        {
+          "id": 27,
+          "question": "What type of method can access class variables?",
+          "choices": ["Instance methods", "Static methods only", "Recursive methods only", "Void methods only"],
+          "answer": "Instance methods"
+        },
+        {
+          "id": 28,
+          "question": "Which is true about method calls?",
+          "choices": [
+            "Arguments must match the parameters in type and order",
+            "Arguments can be fewer than parameters",
+            "Arguments can be different type",
+            "Arguments are optional"
+          ],
+          "answer": "Arguments must match the parameters in type and order"
+        },
+        {
+          "id": 29,
+          "question": "Which keyword allows multiple methods to share the same name?",
+          "choices": ["overload", "return", "static", "final"],
+          "answer": "overload"
+        },
+        {
+          "id": 30,
+          "question": "What is the output of this code?\nstatic int add(int x, int y) { return x + y; }\nSystem.out.println(add(2,3));",
+          "choices": ["5", "23", "Error", "0"],
+          "answer": "5"
+        },
+        {
+          "id": 31,
+          "question": "Where is a variable declared inside a block accessible?",
+          "choices": ["Only inside the block", "Outside the method", "Globally", "Inside the class only"],
+          "answer": "Only inside the block"
+        },
+        {
+          "id": 32,
+          "question": "In the recursion example sum(10), what is the first number added?",
+          "choices": ["0", "1", "10", "5"],
+          "answer": "10"
+        },
+        {
+          "id": 33,
+          "question": "Which method type belongs to a class rather than an object?",
+          "choices": ["Static", "Instance", "Recursive", "Void"],
+          "answer": "Static"
+        },
+        {
+          "id": 34,
+          "question": "What does method overloading improve?",
+          "choices": [
+            "Readability and flexibility",
+            "Memory usage",
+            "Loop speed",
+            "Variable scope"
+          ],
+          "answer": "Readability and flexibility"
+        },
+        {
+          "id": 35,
+          "question": "Which of these is a correct recursive call?",
+          "choices": [
+            "sum(n-1);",
+            "sum();",
+            "return;",
+            "void sum()"
+          ],
+          "answer": "sum(n-1);"
+        },
+        {
+          "id": 36,
+          "question": "Can a method call another method inside its body?",
+          "choices": ["Yes", "No", "Only static methods", "Only recursive methods"],
+          "answer": "Yes"
+        },
+        {
+          "id": 37,
+          "question": "Which method scope allows variables to exist throughout the method only?",
+          "choices": ["Local variables", "Class variables", "Static variables", "Global variables"],
+          "answer": "Local variables"
+        },
+        {
+          "id": 38,
+          "question": "Which of the following is true about static methods?",
+          "choices": [
+            "They can be called without creating an object",
+            "They cannot access static variables",
+            "They must return void",
+            "They can only call recursive methods"
+          ],
+          "answer": "They can be called without creating an object"
+        },
+        {
+          "id": 39,
+          "question": "What does this code print?\nstatic void sayHi() { System.out.println(\"Hi\"); }\nsayHi();",
+          "choices": ["Hi", "sayHi", "Error", "null"],
+          "answer": "Hi"
+        },
+        {
+          "id": 40,
+          "question": "Why is recursion considered elegant in programming?",
+          "choices": [
+            "It breaks problems into smaller, simpler steps",
+            "It always runs faster than loops",
+            "It uses no memory",
+            "It cannot have errors"
+          ],
+          "answer": "It breaks problems into smaller, simpler steps"
+        }
+      ]
+    },
+
+    {
+      "id": 3,
+      "title": "OOP ",
+      "description": "Let's test your oop skills here",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What does OOP stand for in Java?",
+          "answer": "Object-Oriented Programming",
+          "choices": ["Object-Oriented Programming", "Overloaded Operations Programming", "Online Object Programming", "Optional Object Procedures"]
+        },
+        {
+          "id": 2,
+          "question": "Which of the following is NOT an advantage of OOP over procedural programming?",
+          "answer": "Slower execution",
+          "choices": ["Code reusability", "Clear program structure", "Slower execution", "Easier debugging"]
+        },
+        {
+          "id": 3,
+          "question": "Which statement correctly defines a class?",
+          "answer": "A class is a blueprint for creating objects",
+          "choices": ["A class is an instance of an object", "A class is a blueprint for creating objects", "A class is a method of an object", "A class stores only static values"]
+        },
+        {
+          "id": 4,
+          "question": "Consider the code below. What will it output?",
+          "code": "public class Main {\n    int x = 5;\n\n    public static void main(String[] args) {\n        Main myObj1 = new Main();\n        Main myObj2 = new Main();\n        myObj2.x = 25;\n        System.out.println(myObj1.x);\n        System.out.println(myObj2.x);\n    }\n}\n",
+          "answer": "5\n25",
+          "choices": ["5\n5", "25\n25", "5\n25", "25\n5"]
+        },
+        {
+          "id": 5,
+          "question": "How do you create multiple objects of the same class?",
+          "answer": "By using the new keyword multiple times",
+          "choices": ["By using the same class multiple times", "By using the new keyword multiple times", "By creating multiple classes", "By calling main() multiple times"]
+        },
+        {
+          "id": 6,
+          "question": "What keyword is used to declare a class in Java?",
+          "answer": "class",
+          "choices": ["object", "class", "main", "public"]
+        },
+        {
+          "id": 7,
+          "question": "What is the output of the following code?",
+          "code": "public class Main {\n    int x = 5;\n\n    public static void main(String[] args) {\n        Main myObj = new Main();\n        System.out.println(myObj.x);\n    }\n}\n",
+          "answer": "5",
+          "choices": ["0", "5", "Error", "null"]
+        },
+        {
+          "id": 8,
+          "question": "What is the correct way to declare a final attribute in a class?",
+          "answer": "final int x = 10;",
+          "choices": ["int final x = 10;", "final int x = 10;", "int x = final 10;", "final x = 10;"]
+        },
+        {
+          "id": 9,
+          "question": "What is the output of the following code?",
+          "code": "public class Main {\n    final int x = 10;\n\n    public static void main(String[] args) {\n        Main myObj = new Main();\n        myObj.x = 25;\n        System.out.println(myObj.x);\n    }\n}\n",
+          "answer": "Error",
+          "choices": ["10", "25", "Error", "null"]
+        },
+        {
+          "id": 10,
+          "question": "What is a constructor in Java?",
+          "answer": "A special method to initialize objects",
+          "choices": [") A method to create classes", "A special method to initialize objects", "A static method", "A private variable"]
+        },
+        {
+          "id": 11,
+          "question": "Consider the code below. What will it output?",
+          "code": "public class Main {\n    int x;\n\n    public Main(int y) {\n        x = y;\n    }\n\n    public static void main(String[] args) {\n        Main myObj = new Main(5);\n        System.out.println(myObj.x);\n    }\n}\n",
+          "answer": "5",
+          "choices": ["0", "5", "Error", "null"]
+        },
+        {
+          "id": 12,
+          "question": "Which keyword refers to the current object in Java?",
+          "answer": "this",
+          "choices": ["current", "object", "this", "self"]
+        },
+        {
+          "id": 13,
+          "question": "What does the static keyword mean when applied to a method?",
+          "answer": "Method belongs to the class, not an object",
+          "choices": ["Method cannot be overridden", "Method belongs to the class, not an object", "Method is private by default", "Method runs only once"]
+        },
+        {
+          "id": 14,
+          "question": "Consider the code below. What is the output?",
+          "code": "public class Main {\n    public void fullThrottle() {\n        System.out.println(\"The car is going as fast as it can!\");\n    }\n\n    public void speed(int maxSpeed) {\n        System.out.println(\"Max speed is: \" + maxSpeed);\n    }\n\n    public static void main(String[] args) {\n        Main myCar = new Main();\n        myCar.fullThrottle();\n        myCar.speed(200);\n    }\n}\n",
+          "answer": "The car is going as fast as it can!\nMax speed is: 200",
+          "choices": ["The car is going as fast as it can!", "Max speed is: 200", "The car is going as fast as it can!\nMax speed is: 200", "Error"]
+        },
+        {
+          "id": 15,
+          "question": "What does encapsulation achieve in Java?",
+          "answer": "Hiding sensitive data using private variables",
+          "choices": ["Hiding sensitive data using private variables", "Running multiple objects simultaneously", "Making methods static", "Increasing program execution speed"]
+        },
+        {
+          "id": 16,
+          "question": "How do you access a private variable from outside a class?",
+          "answer": "Directly using dot notation",
+          "choices": ["Directly using dot notation", "Using getter and setter methods", "Using static keyword", "You cannot access it"]
+        },
+        {
+          "id": 17,
+          "question": "Consider the code below. Which line will produce an error?",
+          "code": "class Person {\n    private String name;\n\n    public String getName() { return name; }\n    public void setName(String name) { this.name = name; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Person p = new Person();\n        p.name = \"John\";\n        System.out.println(p.name);\n    }\n}\n",
+          "answer": "Both B and C",
+          "choices": ["Person p = new Person();", "p.name = \"John\";", "System.out.println(p.name);", "Both B and C"]
+        },
+        {
+          "id": 18,
+          "question": "Which of the following is an access modifier in Java?",
+          "answer": "public",
+          "choices": ["final", "static", "public", "abstract"]
+        },
+        {
+          "id": 19,
+          "question": "Which non-access modifier is used to prevent a method from being overridden?",
+          "answer": "final",
+          "choices": ["static", "final", "transient", "volatile"]
+        },
+        {
+          "id": 20,
+          "question": "What is the correct syntax to import the Scanner class from the Java API?",
+          "answer": "import java.util.Scanner;",
+          "choices": ["import java.io.Scanner;", "import java.util.Scanner;", "import Scanner;", "import java.Scanner;"]
+        },
+            {
+              "id": 21,
+              "question": "What is the output of this inheritance example?",
+              "code": "class Vehicle {\n  protected String brand = \"Ford\";\n  public void honk() {\n    System.out.println(\"Tuut, tuut!\");\n  }\n}\n\nclass Car extends Vehicle {\n  private String modelName = \"Mustang\";\n  public static void main(String[] args) {\n    Car myCar = new Car();\n    myCar.honk();\n    System.out.println(myCar.brand + \" \" + myCar.modelName);\n  }\n}",
+              "answer": "Tuut, tuut!\nFord Mustang",
+              "choices": ["Tuut, tuut!\nFord Mustang", "Ford Mustang\nTuut, tuut!", "Error", "Tuut, tuut!"]
+            },
+            {
+              "id": 22,
+              "question": "What happens if we try to inherit from a final class?",
+              "code": "final class Vehicle {}\nclass Car extends Vehicle {}",
+              "answer": "Error: cannot inherit from final Vehicle",
+              "choices": ["Error: cannot inherit from final Vehicle", "No output", "Car object created", "Ford Mustang"]
+            },
+            {
+              "id": 23,
+              "question": "Output of calling a method overridden in subclass using super?",
+              "code": "class Animal {\n  public void sound() {\n    System.out.println(\"Animal sound\");\n  }\n}\nclass Dog extends Animal {\n  public void sound() {\n    super.sound();\n    System.out.println(\"Dog barks\");\n  }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Dog myDog = new Dog();\n    myDog.sound();\n  }\n}",
+              "answer": "Animal sound\nDog barks",
+              "choices": ["Animal sound\nDog barks", "Dog barks\nAnimal sound", "Dog barks", "Animal sound"]
+            },
+            {
+              "id": 24,
+              "question": "What is printed by abstract class method call?",
+              "code": "abstract class Animal {\n  public abstract void sound();\n  public void sleep() {\n    System.out.println(\"Zzz\");\n  }\n}\nclass Cat extends Animal {\n  public void sound() {\n    System.out.println(\"Meow\");\n  }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Cat c = new Cat();\n    c.sound();\n    c.sleep();\n  }\n}",
+              "answer": "Meow\nZzz",
+              "choices": ["Meow\nZzz", "Zzz\nMeow", "Meow", "Error"]
+            },
+            {
+              "id": 25,
+              "question": "What will be printed when accessing an interface method?",
+              "code": "interface Animal {\n  void sound();\n}\nclass Pig implements Animal {\n  public void sound() {\n    System.out.println(\"Oink Oink\");\n  }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Pig p = new Pig();\n    p.sound();\n  }\n}",
+              "answer": "Oink Oink",
+              "choices": ["Oink Oink", "Error", "Pig", "No output"]
+            },
+            {
+              "id": 26,
+              "question": "What happens when we create an inner class object?",
+              "code": "class Outer {\n  int x = 10;\n  class Inner {\n    int y = 5;\n  }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Outer outer = new Outer();\n    Outer.Inner inner = outer.new Inner();\n    System.out.println(inner.y + outer.x);\n  }\n}",
+              "answer": "15",
+              "choices": ["15", "10", "5", "Error"]
+            },
+            {
+              "id":  27,
+              "question": "Output of static inner class?",
+              "code": "class Outer {\n  static class Inner {\n    int y = 5;\n  }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Outer.Inner inner = new Outer.Inner();\n    System.out.println(inner.y);\n  }\n}",
+              "answer": "5",
+              "choices": ["5", "0", "Error", "Undefined"]
+            },
+            {
+              "id": 28,
+              "question": "Output of polymorphism example?",
+              "code": "class Animal {\n  public void sound() { System.out.println(\"Animal sound\"); }\n}\nclass Dog extends Animal {\n  public void sound() { System.out.println(\"Woof\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Animal a = new Dog();\n    a.sound();\n  }\n}",
+              "answer": "Woof",
+              "choices": ["Woof", "Animal sound", "Error", "Undefined"]
+            },
+            {
+              "id": 29,
+              "question": "What will print when using super() to call parent constructor?",
+              "code": "class Animal {\n  Animal() { System.out.println(\"Animal created\"); }\n}\nclass Dog extends Animal {\n  Dog() { super(); System.out.println(\"Dog created\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Dog d = new Dog();\n  }\n}",
+              "answer": "Animal created\nDog created",
+              "choices": ["Animal created\nDog created", "Dog created\nAnimal created", "Dog created", "Animal created"]
+            },
+            {
+              "id": 30,
+              "question": "Output of calling method on anonymous class?",
+              "code": "class Animal {\n  public void sound() { System.out.println(\"Animal\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Animal a = new Animal() {\n      public void sound() { System.out.println(\"Woof\"); }\n    };\n    a.sound();\n  }\n}",
+              "answer": "Woof",
+              "choices": ["Woof", "Animal", "Error", "Undefined"]
+            },
+            {
+              "id": 31,
+              "question": "Output when enum is printed?",
+              "code": "enum Level { LOW, MEDIUM, HIGH }\npublic class Main {\n  public static void main(String[] args) {\n    Level l = Level.MEDIUM;\n    System.out.println(l);\n  }\n}",
+              "answer": "MEDIUM",
+              "choices": ["MEDIUM", "LOW", "HIGH", "Error"]
+            },
+            {
+              "id": 32,
+              "question": "Output of enum with constructor?",
+              "code": "enum Level {\n  LOW(\"Low\"), MEDIUM(\"Medium\"), HIGH(\"High\");\n  private String desc;\n  Level(String d) { desc = d; }\n  public String getDesc() { return desc; }\n}\npublic class Main {\n  public static void main(String[] args) {\n    System.out.println(Level.HIGH.getDesc());\n  }\n}",
+              "answer": "High",
+              "choices": ["High", "HIGH", "MEDIUM", "LOW"]
+            },
+            {
+              "id": 33,
+              "question": "Output of calling overridden method with multiple inheritance interfaces?",
+              "code": "interface A { void msg(); }\ninterface B { void msg(); }\nclass C implements A, B {\n  public void msg() { System.out.println(\"Hello\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    C obj = new C();\n    obj.msg();\n  }\n}",
+              "answer": "Hello",
+              "choices": ["Hello", "Error", "A", "B"]
+            },
+            {
+              "id": 34,
+              "question": "Output when accessing parent attribute with same name?",
+              "code": "class Animal { String type = \"Animal\"; }\nclass Dog extends Animal {\n  String type = \"Dog\";\n  void printType() { System.out.println(super.type); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Dog d = new Dog();\n    d.printType();\n  }\n}",
+              "answer": "Animal",
+              "choices": ["Animal", "Dog", "Error", "Undefined"]
+            },
+            {
+              "id": 35,
+              "question": "Output when looping through enum constants?",
+              "code": "enum Level { LOW, MEDIUM, HIGH }\npublic class Main {\n  public static void main(String[] args) {\n    for(Level l : Level.values()) { System.out.println(l); }\n  }\n}",
+              "answer": "LOW\nMEDIUM\nHIGH",
+              "choices": ["LOW\nMEDIUM\nHIGH", "LOW\nHIGH\nMEDIUM", "Error", "Undefined"]
+            },
+            {
+              "id": 36,
+              "question": "Output when inner class accesses outer class attribute?",
+              "code": "class Outer { int x = 10; class Inner { int getOuter() { return x; } } }\npublic class Main {\n  public static void main(String[] args) {\n    Outer o = new Outer();\n    Outer.Inner i = o.new Inner();\n    System.out.println(i.getOuter());\n  }\n}",
+              "answer": "10",
+              "choices": ["10", "5", "Error", "Undefined"]
+            },
+            {
+              "id": 37,
+              "question": "Output when using Scanner for input (assume input is 'John')?",
+              "code": "import java.util.Scanner;\npublic class Main {\n  public static void main(String[] args) {\n    Scanner sc = new Scanner(System.in);\n    String name = sc.nextLine();\n    System.out.println(\"Name: \" + name);\n  }\n}",
+              "answer": "Name: John",
+              "choices": ["Name: John", "John", "Error", "Undefined"]
+            },
+            {
+              "id": 38,
+              "question": "Output of polymorphism with multiple subclasses?",
+              "code": "class Animal { void sound() { System.out.println(\"Animal\"); } }\nclass Pig extends Animal { void sound() { System.out.println(\"Oink\"); } }\nclass Dog extends Animal { void sound() { System.out.println(\"Woof\"); } }\npublic class Main {\n  public static void main(String[] args) {\n    Animal a1 = new Pig();\n    Animal a2 = new Dog();\n    a1.sound();\n    a2.sound();\n  }\n}",
+              "answer": "Oink\nWoof",
+              "choices": ["Oink\nWoof", "Animal\nAnimal", "Woof\nOink", "Error"]
+            },
+            {
+              "id": 39,
+              "question": "Output of calling abstract class method from subclass object?",
+              "code": "abstract class Animal { abstract void sound(); }\nclass Pig extends Animal { void sound() { System.out.println(\"Oink\"); } }\npublic class Main {\n  public static void main(String[] args) {\n    Animal a = new Pig();\n    a.sound();\n  }\n}",
+              "answer": "Oink",
+              "choices": ["Oink", "Error", "Animal", "Undefined"]
+            },
+            {
+              "id": 40,
+              "question": "Output when calling interface method via anonymous class?",
+              "code": "interface Greeting { void hello(); }\npublic class Main {\n  public static void main(String[] args) {\n    Greeting g = new Greeting() { public void hello() { System.out.println(\"Hi\"); } };\n    g.hello();\n  }\n}",
+              "answer": "Hi",
+              "choices": ["Hi", "Hello", "Error", "Undefined"]
+            }
+      ]
+    }
+  ]
+}

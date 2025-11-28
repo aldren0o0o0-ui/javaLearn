@@ -1,0 +1,22 @@
+.keyword {
+    -fx-fill: #0d6efd; /* blue */
+    -fx-font-weight: bold;
+}
+
+.string {
+    -fx-fill: #d63384; /* pink */
+}
+
+.comment {
+    -fx-fill: #6c757d; /* gray */
+    -fx-font-style: italic;
+}
+
+.brace, .paren, .bracket {
+    -fx-fill: #198754; /* green */
+    -fx-font-weight: bold;
+}
+
+.semicolon {
+    -fx-fill: #6f42c1; /* purple */
+}

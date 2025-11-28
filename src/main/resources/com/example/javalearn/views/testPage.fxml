@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.javalearn.controllers.TestPageController"
+           prefHeight="400" prefWidth="600">
+
+    <ScrollPane fx:id="scrollPane" fitToWidth="true" fitToHeight="true">
+        <VBox fx:id="quizContainer"
+              spacing="20"
+              style="-fx-padding: 20; -fx-background-color: #f8f9fa;">
+
+            <!-- QUIZ TITLE -->
+            <Label fx:id="quizTitle"
+                   text="Quiz Title"
+                   style="-fx-font-size: 24px; -fx-font-weight: bold;" />
+
+            <!-- Instructions -->
+            <Label fx:id="instructions"
+                   text="Choose the letter of the correct answer."
+                   style="-fx-font-size: 16px; -fx-text-fill: #555;" />
+
+            <!-- MAIN QUESTION HOLDER -->
+            <VBox fx:id="questionBox"
+                  spacing="20" />
+
+        </VBox>
+    </ScrollPane>
+
+</StackPane>

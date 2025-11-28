@@ -1,0 +1,1898 @@
+{
+  "sections": [
+    {
+      "id": 1,
+      "title": "Java Fundamentals",
+      "description": "Covers the core basics of Java including syntax, variables, datatypes, and operators.",
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Introduction to Java",
+          "description": "This lesson introduces the Java programming language, its core concepts, key features, and common applications. You will learn about Java's origins, its platform independence, and why it's a preferred choice for building scalable and secure applications.",
+          "time": "⌚ 15 min",
+          "level": "beginner",
+          "subtopics": [
+            {
+              "title": "What is Java?",
+              "description": "Java is a versatile and widely used programming language that was first released by Sun Microsystems  in 1995. It was developed by James Gosling and his team to address the complexities of C and C++, while providing a platform-independent and object-oriented approach to software development. Java has since become one of the most popular languages for building various types of applications, including web, mobile, desktop and enterprise solutions. In this Lesson, we will provide an overview of Java language, features, explore applications and provide more lessons for further learning."
+            },
+            {
+              "title": "Overview of the Java Language",
+              "description": "Java is a general-purpose programming language that follows the \"Write Once, Run Anywhere\"(WORA) principle. This means that Java program can be compiled into platform-independent bytecode, which can be executed on any device with a Java Virtual Machine (JVM) installed. The JVM acts as am interpreter that translate the bytecode into machine code specific to the underlying operating system. \n\n Java is also known for its object-oriented programming (OOP) paradigm. It encourages the use of classes and objects to model real-world entities and their interactions. This approach promotes code reusability, modularity and maintainability. \n\n Here's an example of a simple \"Hello, World!\" program written in Java:",
+              "code": "public class Main { \n\t public static void main(String[] args)  {\n\t\t System.out.println(\"Hello, Java!\"); \n\t} \n}",
+              "explanation": "In the code above, 'public class Main' defines a class named 'Main'. The 'main()' method is the entry point of a Java program, and 'System.out.println()' is used to display output."
+            },
+            {
+              "title": "Features of Java",
+              "description": "Java is known for its several features that have contributed to its widespread application adoption and popularity. Some of the notable features of Java include:",
+              "points": [
+                {
+                  "title": "1. Platform Independence",
+                  "description": "Java platform independence is one of its most significant advantages. By compiling Java source code into bytecode. It can run on any device with a compatible JVM. This allows developer write applications that can be deployed on various platforms without modification."
+                },
+                {
+                  "title": "2. Object-Oriented Programming (OOP)",
+                  "description": "Java is fully object-oriented, meaning everything in Java is an object. It supports principle such as encapsulation, inheritance, and polymorphism, allowing developers to create well-structured and reusable code. "
+                },
+                {
+                  "title": "3. Robust and Secure",
+                  "description": "Java was designed with a focus on robustness and security. It includes features like automatic memory management (garbage collection) to prevent memory leaks and runtime exceptions, providing an more stable environment for applications. "
+                },
+                {
+                  "title": "4. Rich Standard Library",
+                  "description": "Java comes with a comprehensive standard library that provides a wide range of classes and methods for performing common tasks. The Standard Library simplifies development by offering ready-to-use functionality for tasks such as input/output, networking, data manipulation and more. "
+                },
+                {
+                  "title": "5. Multithreading and Concurrency",
+                  "description": "Java supports multithreading and concurrency, allowing developers to create applications that can perform multiple tasks simultaneously. This is particularly useful for applications that require handling multiple operations concurrently, such as web servers and GUI applications."
+                },
+                {
+                  "title": "6. Performance and Portability",
+                  "description": "While Java is an interpreted language, advancements in JVM technology have made it highly. Additionally, Java's portability allows applications to be easily migrated and run on different platforms with minimal changes. "
+                }
+              ]
+            },
+            {
+              "title": "Applications of Java",
+              "description": "Java's versability and robustness have made it a popular for a wide range of applications. Some notable applications of Java included:",
+              "points": [
+                {
+                  "title": "1. Web development. ",
+                  "description": "Java is widely used for building web applications and dynamic websites using technologies such as JavaServer Pages (JSP), Servlets, and frameworks like Spring and JavaServer Faces (JSF). "
+                },
+                {
+                  "title": "2. Mobile Application",
+                  "description": "Java has been traditional programming language for Android app development, though Kotlin has become increasingly popular in recent years."
+                },
+                {
+                  "title": "3. Enterprise Software",
+                  "description": "Java is a common choice for developing large-scale, enterprise-level applications due to its scalability, reliability, and extensive libraries. "
+                },
+                {
+                  "title": "4, Desktop Applications",
+                  "description": "Java Swing and JavaFX are used for creating desktop application with graphical User Interfaces (GUI)."
+                },
+                {
+                  "title": "5. Cloud-Based Applications",
+                  "description": "Java is frequently used in cloud-based applications and services due to its ability to scale and it cloud-friendly ecosystem. "
+                },
+                {
+                  "title": "6. Big Data and Analytics",
+                  "description": "Java is used in big data processing frameworks like Apache Hadoop and Apache Spark, as well as in data science and analytics applications."
+                },
+                {
+                  "title": "7. Internet of Things (IOT).",
+                  "description": "Java's ability to run on various hardware platforms and it support for embedded systems make it suitable for IOT development."
+                }
+              ]
+            },
+            {
+              "title": "Conclusion",
+              "description": "In conclusion, the Java programming language offers a versatile and robust platform for building a wide range of applications. Its platform independence, object-oriented paradigm, and extensive standard library make it an excellent choice for web development, enterprise solutions, mobile applications and more. By understanding the overview, features, and applications of Java, you have gained insights into why it remains into why it remains a popular and relevant programming language in the software development industry. "
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Basic Structure of a Java Program",
+          "description": "Understand the syntax and structure of a Java program.",
+          "time": "⌚ 15 min",
+          "level": "beginner",
+          "subtopics": [
+            {
+              "title": "Java Program Template",
+              "description": "Java programs also follow a specific structure that includes various components, each serving a particular purpose. Understanding the structure and the role of the main method is essential for writing and executing Java programs successfully. In this guide, we will provide a comprehensive overview of the basic structure of a Java program, including the main method and program execution flow.",
+              "code": "public class Main {\n\t public static void main(String[] args) {\n\t\t System.out.println(\"Hello, World!\"); \n\t} \n}"
+            },
+            {
+              "title": "Introduction",
+              "description": "The structure of a Java program provides an organized framework for writing code and defines how the program function. It ensures that the code is well-structured, readable and maintainable. The main method, in particular, serves as the entry point of a Java program and controls the program's execution flows. Understanding the basic structure and the role of the main method is fundamental to writing Java programs. "
+            },
+            {
+              "title": "Structure of a Java Program",
+              "description": "A Java program consists of various components, including package declarations, import statements, class definitions, and the main method. Here's the basic structure of a Java program: ",
+              "code": "// Package declaration (optional) \n// package com.example.app; \n\n // import statements (optional) \n\n // class definition \n public class Main { \n\t //Main method \n\tpublic static void main(String args[]) { \n \t\t // main method body and a printing method \n\t\t System.out.println(\"Hello, World\"); \n\t } \n}"
+            },
+            {
+              "title": "Let's discuss each components: ",
+              "points": [
+                {
+                  "title": "1. Package Declaration ( optional )",
+                  "description": "A Java program can be organized into package, which are used to group related classes together. The package declaration, if presents, should be the first line of code in a java file. It specifies the package to which the class belongs. Packages are optional, but they are essential for organizing large projects and avoiding naming conflicts. "
+                },
+                {
+                  "title": "2. Import Statement ( optional )",
+                  "description": "Import statement allow you to access classes and other elements from external packages without specifying their fully qualified names. Import statements, if used, follow the package declaration and precede the class definition. If no statement is present, Java uses class from the default java.lang package automatically."
+                },
+                {
+                  "title": "3. Class definition",
+                  "description": "A Java program typically consists of one or more classes. The class definition contains the behavior and properties of objects belonging to that class. A java source file can contain only one public class, and the filename should match the name of the public class. If there is no public class, the filename can be anything."
+                },
+                {
+                  "title": "4. Main method and Program execution Flow",
+                  "description": "The main method serves as the entry point of a Java program. It has a specific signature, and the Java Virtual Machine (JVM) looks for this method to start the program's execution. \n The main method must have the following signature. \n\n\t • The access modifier must be 'public' ( as the JVM needs to access it from outside the class. \n\t • The return type is 'void', indication that the method does not return any value. \n\t• The method name must be 'main'. \n\t • the method must take an array of string as it parameter. This array, commonly name 'args', hold any command-line arguments passed to the program. \n\n The program execution flow follows the statements inside the main method from the top to bottom. Additional method can called from the main method or from other methods defined in the program. By organizing code into methods, the program's logic can be modularized, making it easier to understand, maintain and debug."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Java Output / Print",
+          "description": "In this lesson you will Learn how to print text and numbers",
+          "time": "10 min",
+          "level": "Beginner",
+          "subtopics": [
+            {
+              "title": "Print Text",
+              "description": "You learned from the previous chapter that you can use the println() method to output values or print text in java.",
+              "code": "public class Main { \n\t public static void main(String[] args) { \n\t\tSystem.out.println(\"Hello, World!\"); \n\t} \n}"
+            },
+            {
+              "title": "Println to print new line",
+              "description": "You can add as many println() methods as you want. Note that it will add new line for each",
+              "code": "public class Main {\n\t public static void main(String[] args) { \n\t\tSystem.out.println(\"Hello, World!\"); \n\t\tSystem.out.println(\"I am learning Java!\");\n\t\tSystem.out.println(\"Java is awesome!\"); \n\t} \n}"
+            },
+            {
+              "title": "Double Quotes",
+              "description": "Text must be wrapped inside double quotations mark \"\". \n \n If you forget the double quotes, an error occurs:",
+              "code": "public class Main {\n\t public static void main(String[] args) { \n\t\tSystem.out.println(\"Hello, World!\"); \n\t\tSystem.out.println(This statement will produce an error);\n\t} \n}"
+            },
+            {
+              "title": "The Print() Method",
+              "description": "There is also a print() method, which is similar to println(). \n\n The only difference is that it does not insert a new line at the end of the output.",
+              "code": "public class Main {\n\t public static void main(String[] args) { \n\t\tSystem.out.println(\"Hello, World!\"); \n\t\tSystem.out.print(\"I will print on the same line\");\n\t} \n}"
+            },
+            {
+              "title": "Print Numbers",
+              "description": "You can also use the println method to print numbers \n\n You can also perform mathematical calculations inside the println() method. \n\n However, unlike text, we don't put numbers inside double quotes: ",
+              "code": "public class Main {\n\t public static void main(String[] args) { \n\t\tSystem.out.println(1); \n\t\tSystem.out.print(2);  \n\t\tSystem.out.println(1 + 2);\n\t } \n}"
+            },
+            {
+              "title": "conclusion",
+              "description": "In this tutorial, we will only use println() as it makes code output easier to read"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Java Comments",
+          "description": "It will help your code more readable",
+          "time": "7 min",
+          "level": "Beginner",
+          "subtopics": [
+            {
+              "title": "Java Comments",
+              "description": "Comments cab be used to explain Java code and make to make it more readable. Ir can also be used to prevent execution when testing alternative code."
+            },
+            {
+              "title": "Single-line Comments",
+              "description": "Single-line comments start with two forward slashes (//). \n\n Any text between // and ebd of the line is ignored by Java (will not be executed). \n\n This example uses a single-line comment before a line of code. ",
+              "code": "public class Main {\n\t public static void main(String[] args) { \n\t\t // This is a comment \n\t\tSystem.out.println(\"Hello World\"); \n\t } \n}"
+            },
+            {
+              "title": "Java Multi-line Comments",
+              "description": "Multi-line comments start with /* and ends with */. \n\n Any text between /* and */ will be ignored by Java. \n\n This example uses a multi-line comment (a comment block) to explain the code: ",
+              "code": "public class Main {\n\t public static void main(String[] args) { \n\t\t /* The code below will print the words Hello World \n\t\t to the screen, and it is amazing */ \n\t\tSystem.out.println(\"Hello World\"); \n\t } \n}"
+            },
+            {
+              "title": "conclusion",
+              "description": "Single or multi-line comments? It's up to you which one you use. Normally, we use // for short comments, and /* */ for longer."
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Java Variables",
+          "description": "Variables are containers for storing data values.",
+          "time": "15 min",
+          "level": "Beginner",
+          "subtopics": [
+            {
+              "title": "Java Variables",
+              "description": "Variables are containers for storing data values. \n\n In Java, there are different 'types' of variables, for example:",
+              "points": [
+                {
+                  "title": "String",
+                  "description" : "Stores text, such as \"Hello\". String values are surrounded by double quotes"
+                },
+                {
+                  "title": "int",
+                  "description" : "Stores integers (whole numbers), without decimals, such as 123 or -123"
+                },
+                {
+                  "title": "float",
+                  "description" : "Stores floating point numbers, with decimals, such as 19.99 or -19.99"
+                },
+                {
+                  "title": "char",
+                  "description" : "Stores single characters, such as 'a' or 'B'. Char values are surrounded by single quotes"
+                },
+                {
+                  "title": "boolean",
+                  "description" : "Stores values with two states: true or false"
+                }
+              ]
+            },
+            {
+              "title": "Declaring (Creating) Variables",
+              "description": "To create a variable in Java, you need to: Choose a type (like int or String)\n \t • Choose a type (like int or String) \n\t • Give the variable a name (like x, age, or name)\n\t • Optionally assign it a value using =",
+              "points": [
+                {
+                  "title": "Syntax",
+                  "syntax": "type variableName = value;"
+                },
+                {
+                  "title": "Example",
+                  "description": "Create a variable called name of type String and assign it the value \"John\".\nThen we use println() to print the name variable:",
+                  "syntax": "String name = \"John\";\nSystem.out.println(name);"
+                },
+                {
+                  "title": "Example",
+                  "description": "Create a variable called myNum of type int and assign it the value 15:",
+                  "syntax": "int myNum = 15;\nSystem.out.println(myNum);"
+                },
+                {
+                  "title": "Example",
+                  "description": "You can also declare a variable without assigning the value, and assign the value later:",
+                  "syntax": "int myNum;\nmyNum = 15;\nSystem.out.println(myNum);"
+                },
+                {
+                  "title": "Example",
+                  "description": "Note that if you assign a new value to an existing variable, it will overwrite the previous value: \nChange the value of myNum from 15 to 20:",
+                  "syntax": "int myNum = 15;\nmyNum = 20;  // myNum is now 20\nSystem.out.println(myNum);"
+                }
+              ]
+            },
+            {
+              "title": "Final Variables",
+              "description": "If you don't want others (or yourself) to overwrite existing values, use the final keyword (this will declare the variable as \"final\" or \"constant\", which means unchangeable and read-only):",
+              "code": "public class Main {\n\t public static void main(String[] args) { \n\t\t final int myNum = 15;\nmyNum = 20;  // will generate an error: cannot assign a value to a final variable\n\t } \n}"
+            },
+            {
+              "title": "conclusion",
+              "description": "You will learn more about data types in the next section."
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "title": "Java Data Types",
+          "description": "A variable in Java must be a specified data types",
+          "time": "7 min",
+          "level": "Beginner",
+          "subtopics": [
+            {
+              "title":" Java Data Types",
+              "description": "As explained in the previous chapter, a variable in Java must be a specified data type:",
+              "example": "int myNum = 5;               // Integer (whole number)\nfloat myFloatNum = 5.99f;    // Floating point number\nchar myLetter = 'D';         // Character\nboolean myBool = true;       // Boolean\nString myText = \"Hello\";     // String",
+              "points": [
+                {
+                  "title": "Data types are divided into two groups",
+                  "description": "• Primitive data types - includes byte, short, int, long, float, double, boolean and char\n• Non-primitive data types - such as String, Arrays and Classes (you will learn more about these in a later chapter)"
+                }
+              ]
+            },
+            {
+              "title": "Primitive Data Types",
+              "description": "A primitive data type specifies the type of a variable and the kind of values it can hold.\n\nThere are eight primitive data types in Java:",
+              "points": [
+                {
+                  "title": "byte",
+                  "description": "Stores whole numbers from -128 to 127"
+                },
+                {
+                  "title": "short",
+                  "description": "Stores whole numbers from -32,768 to 32,767"
+                },{
+                  "title": "int",
+                  "description": "Stores whole numbers from -2,147,483,648 to 2,147,483,647"
+                },{
+                  "title": "long",
+                  "description": "Stores whole numbers from -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807"
+                },{
+                  "title": "float",
+                  "description": "Stores fractional numbers. Sufficient for storing 6 to 7 decimal digits"
+                },{
+                  "title": "double",
+                  "description": "Stores fractional numbers. Sufficient for storing 15 to 16 decimal digits"
+                },{
+                  "title": "boolean",
+                  "description": "Stores true or false values"
+                },{
+                  "title": "char",
+                  "description": "Stores a single character/letter or ASCII values"
+                }
+              ]
+            },
+            {
+              "title": "You Cannot Change the Type",
+              "description": "Once a variable is declared with a type, it cannot change to another type later in the program:",
+              "example": "int myNum = 5;       // myNum is an int\n// myNum = \"Hello\";  // Error: cannot assign a String to an int\n\nString myText = \"Hi\"; // myText is a String\n// myText = 123;      // Error: cannot assign a number to a String"
+            },
+            {
+              "title":"conclusion",
+              "description": "Note: This rule makes Java safer, because the compiler will stop you if you try to mix up types by mistake.\n\nIf you really need to change between types, you must use type casting or conversion methods (for example, turning an int into a double)."
+            },
+            {
+              "title": "Characters",
+              "description": "The char data type is used to store a single character. The character must be surrounded by single quotes, like 'A' or 'c':",
+              "example": "char myGrade = 'B';\nSystem.out.println(myGrade);"
+            },
+            {
+              "title": "ASCII values",
+              "description": "Alternatively, if you are familiar with ASCII values, you can use those to display certain characters:",
+              "example": "char myVar1 = 65, myVar2 = 66, myVar3 = 67;\nSystem.out.println(myVar1);\nSystem.out.println(myVar2);\nSystem.out.println(myVar3);"
+            },
+            {
+              "title": "String",
+              "description": "The String data type is used to store a sequence of characters (text). String values must be surrounded by double quotes:",
+              "example": "String greeting = \"Hello World\";\nSystem.out.println(greeting);"
+            },
+            {
+              "title": "conclusion",
+              "description": "The String type is so much used and integrated in Java, that some call it \"the special ninth type\".\n\nA String in Java is actually a non-primitive data type, because it refers to an object. The String object has methods that are used to perform certain operations on strings. Don't worry if you don't understand the term \"object\" just yet. We will learn more about strings and objects in a later chapter."
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "title": "Java Type Casting",
+          "description": "Converting one data into another",
+          "time": "10 min",
+          "level": "beginner",
+          "subtopics": [
+            {
+              "title": "Java Type Casting",
+              "description": "Type casting means converting one data type into another. For example, turning an int into a double.\n\nIn Java, there are two main types of casting:",
+              "points": [
+                {
+                  "title": "Widening Casting (automatic) ",
+                  "description": " converting a smaller type to a larger type size\nbyte -> short -> char -> int -> long -> float -> double"
+                }, {
+                  "title": "Narrowing Casting (manual)",
+                  "description": "converting a larger type to a smaller type size\ndouble -> float -> long -> int -> char -> short -> byte\n"
+                }
+              ]
+            },
+            {
+              "title": "Widening Casting",
+              "description": "Widening casting is done automatically when passing a smaller size type into a larger size type.\n\nThis works because there is no risk of losing information. For example, an int value can safely fit inside a double:",
+              "example": "int myInt = 9;\ndouble myDouble = myInt; // Automatic casting: int to double\n\nSystem.out.println(myInt);    // Outputs 9\nSystem.out.println(myDouble); // Outputs 9.0"
+            }, {
+              "title": "Narrowing  Casting",
+              "description": "Narrowing casting must be done manually by placing the type in parentheses () in front of the value.\n\nThis is required because narrowing may result in data loss (for example, dropping decimals when converting a double to an int):",
+              "example": "double myDouble = 9.78d;\nint myInt = (int) myDouble; // Manual casting: double to int\n\nSystem.out.println(myDouble); // Outputs 9.78\nSystem.out.println(myInt);    // Outputs 9"
+            }, {
+              "title": "Real-Life Example",
+              "description": "Here is a real-life example of type casting. We calculate the percentage of a user's score in relation to the maximum score in a game.\n\nWe use type casting to make sure that the result is a floating-point value, rather than an integer:",
+              "example": "// Set the maximum possible score in the game to 500\nint maxScore = 500;\n\n// The actual score of the user\nint userScore = 423;\n\n/* Calculate the percentage of the user's score in relation to the maximum available score.\nConvert userScore to double to make sure that the division is accurate */\ndouble percentage = (double) userScore / maxScore * 100.0d;\n\nSystem.out.println(\"User's percentage is \" + percentage);"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "title": "Java Operators",
+          "description": "Operators are used to perform operations",
+          "time": "7 min",
+          "level": "beginner",
+          "subtopics": [
+            {
+              "title": "Java Operators",
+              "description": "Operators are used to perform operations on variables and values.\n\nIn the example below, we use the + operator to add together two values:",
+              "example": "int x = 100 + 50;"
+            },
+            {
+              "title": "Operators",
+              "description": "Although the + operator is often used to add together two values, like in the example above, it can also be used to add together a variable and a value, or a variable and another variable:",
+              "example": "int sum1 = 100 + 50;        // 150 (100 + 50)\nint sum2 = sum1 + 250;      // 400 (150 + 250)\nint sum3 = sum2 + sum2;     // 800 (400 + 400)"
+            }, {
+              "title": "Java Arithmetic Operators",
+              "description": "Arithmetic operators are used to perform common mathematical operations.",
+              "example": "int x = 10;\nint y = 3;\n\nSystem.out.println(x + y); // 13\nSystem.out.println(x - y); // 7\nSystem.out.println(x * y); // 30\nSystem.out.println(x / y); // 3\nSystem.out.println(x % y); // 1\n\nint z = 5;\n++z;\nSystem.out.println(z); // 6\n--z;\nSystem.out.println(z); // 5",
+              "points": [
+                {
+                  "title": "Addition",
+                  "description": "Adds together two values"
+                }, {
+                  "title": "Subtraction",
+                  "description": "Subtracts one value from another"
+                }, {
+                  "title": "Multiplication",
+                  "description": "Multiplies two values"
+                }, {
+                  "title": "Division",
+                  "description": "Divides one value by another"
+                }, {
+                  "title": "Modulus",
+                  "description": "Returns the division remainder"
+                }, {
+                  "title": "Increment",
+                  "description": "Increases the value of a variable by 1"
+                }, {
+                  "title": "Decrement",
+                  "description": "Decreases the value of a variable by 1"
+                }
+              ]
+            },{
+              "title": "Java Assignment Operators",
+              "description": "Assignment operators are used to assign values to variables.\n\nIn the example below, we use the assignment operator (=) to assign the value 10 to a variable called x:",
+              "example": "int x = 10;",
+              "points": [
+                {
+                  "title": "Operator =",
+                  "description": "x = 5 same as x =5"
+                }, {
+                  "title": "Operator =",
+                  "description": "x = 5 same as x = 5"
+                }, {
+                  "title": "Operator +=",
+                  "description": "x += 5 same as x = x + 5"
+                }, {
+                  "title": "Operator -=",
+                  "description": "x -= 5 same as x = x - 5"
+                }, {
+                  "title": "Operator *=",
+                  "description": "x *= 5 same as x = x * 5"
+                }, {
+                  "title": "Operator /=",
+                  "description": "x /= 5 same as x = x / 5"
+                }, {
+                  "title": "Operator %=",
+                  "description": "x %= 5 same as x = x % 5"
+                }, {
+                  "title": "Operator &=",
+                  "description": "x &= 5 same as x = x & 5"
+                }, {
+                  "title": "Operator |=",
+                  "description": "x |= 5 same as x = x | 5"
+                }, {
+                  "title": "Operator =",
+                  "description": "x ^= 5 same as x = x ^ 5"
+                }, {
+                  "title": "Operator =",
+                  "description": "x >>= 5 same as x = x >> 5"
+                }, {
+                  "title": "Operator =",
+                  "description": "x <<= 5 same as x = x << 5"
+                }
+              ]
+            },{
+              "title": "conclusion",
+              "description": "Note: Most assignment operators are just shorter ways of writing code. For example, x += 5 is the same as x = x + 5, but shorter and often easier to read."
+            },{
+              "title": "Real-Life Example: Tracking Savings",
+              "description": "Assignment operators can also be used in real-life scenarios. For example, you can use the += operator to keep track of savings when you add money to an account:",
+              "example": "int savings = 100; \nsavings += 50; // add 50 to savings\nSystem.out.println(\"Total savings: \" + savings);"
+            },{
+              "title": "Java Comparison Operators",
+              "description": "Comparison operators are used to compare two values (or variables). This is important in programming, because it helps us to find answers and make decisions.\n\nThe return value of a comparison is either true or false. These values are known as Boolean values, and you will learn more about them in the Booleans and If..Else chapter.\n\nIn the following example, we use the greater than operator (>) to find out if 5 is greater than 3:",
+              "example": "int x = 5;\nint y = 3;\nSystem.out.println(x > y); // returns true, because 5 is higher than 3",
+              "points": [
+                {
+                  "title": "Operator == ",
+                  "description": "Equal to | x == y"
+                }, {
+                  "title": "Operator >",
+                  "description": "Greater than | x > y"
+                }, {
+                  "title": "Operator <",
+                  "description": "Less than | x < y"
+                }, {
+                  "title": "Operator >=",
+                  "description": "Greater than or equal to | x >= y"
+                }, {
+                  "title": "Operator <=",
+                  "description": "Less than or equal to | x <= y"
+                }
+              ]
+            }, {
+              "title": "Real-Life Example",
+              "description": "Comparison operators are often used in real-world conditions, such as checking if a person is old enough to vote:",
+              "example": "int age = 18;\n\nSystem.out.println(age >= 18); // true, old enough to vote\nSystem.out.println(age < 18);  // false, not old enough"
+            },{
+              "title": "Java Logical Operators",
+              "description": "As with comparison operators, you can also test for true or false values with logical operators. \n\nLogical operators are used to determine the logic between variables or values, by combining multiple conditions::",
+              "points": [
+                {
+                  "title": "Operator && || Logical and",
+                  "description": "Returns true if both statements are true || x < 5 && x < 10"
+                }, {
+                  "title": "Operator || | Logical or>",
+                  "description": "Returns true if one of the statements is true || x < 5 || x < 10"
+                }, {
+                  "title": "Operator ! | Logical not",
+                  "description": "Reverse the result, returns false if the result is true | (x < 5 || x < 10)"
+                }
+              ]
+            }, {
+              "title": "Real-Life Example: Login Check",
+              "description": "The example below shows how logical operators can be used in a real situation, e.g. when checking login status and access rights:",
+              "example": "boolean isLoggedIn = true;\nboolean isAdmin = false;\n\nSystem.out.println(\"Regular user: \" + (isLoggedIn && !isAdmin));\nSystem.out.println(\"Has access: \" + (isLoggedIn || isAdmin));\nSystem.out.println(\"Not logged in: \" + (!isLoggedIn));"
+            },{
+              "title": "Java Operator Precedence",
+              "description": "When a calculation contains more than one operator, Java follows order of operations rules to decide which part to calculate first.\n\nFor example, multiplication happens before addition:",
+              "example": "int result1 = 2 + 3 * 4;     // 2 + 12 = 14\nint result2 = (2 + 3) * 4;   // 5 * 4 = 20\n\nSystem.out.println(result1);\nSystem.out.println(result2);\n\n"
+            },{
+              "title": "Order of Operations",
+              "description": "Here are some common operators, from highest to lowest priority:",
+              "points": [
+                {
+                  "description": "• () | Parentheses"
+                },{
+                  "description": "• *, /, % |  Multiplication, Division, Modulus"
+                },{
+                  "description": "• +, - |  Addition, Subtraction"
+                },{
+                  "description": "• <, >, >=, <= | Comparison"
+                },{
+                  "description": "• ==, != | Equality"
+                },{
+                  "description": "• && | Logical AND"
+                },{
+                  "description": "• || | Logical OR"
+                },{
+                  "description": "• = | Assignment"
+                }
+              ]
+            }, {
+              "title": "conclusion",
+              "description": "Tip: Always use parentheses ( ) if you want to make sure the calculation is done in the order you expect. It also makes your code easier to read."
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "title": "Java String",
+          "description": "Strings are used for storing text",
+          "time": "15 min",
+          "level": "Beginner",
+          "subtopics": [
+            {
+              "title": "Java String",
+              "description": "Strings are used for storing text.\n\nA String variable contains a collection of characters surrounded by double quotes (\"\"):",
+              "example": "String greeting = \"Hello\";"
+            },
+            {
+              "title": "String Length",
+              "description": "A String in Java is actually an object, which means it contains methods that can perform certain operations on strings.\n\nFor example, you can find the length of a string with the length() method:",
+              "example": "String txt = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\";\nSystem.out.println(\"The length of the txt string is: \" + txt.length());"
+            }, {
+              "title": "More String Methods",
+              "description": "There are many string methods available in Java.\n\nFor example:\n\n\t• The toUpperCase() method converts a string to upper case letters.\n\t• The toLowerCase() method converts a string to lower case letters.",
+              "example": "String txt = \"Hello World\";\nSystem.out.println(txt.toUpperCase());   // Outputs \"HELLO WORLD\"\nSystem.out.println(txt.toLowerCase());   // Outputs \"hello world\""
+            }, {
+              "title": "Finding a Character in a String",
+              "description": "The indexOf() method returns the index (the position) of the first occurrence of a specified text in a string (including whitespace):",
+              "example": "String txt = \"Please locate where 'locate' occurs!\";\nSystem.out.println(txt.indexOf(\"locate\")); // Outputs 7"
+            },
+            {
+              "title": "conclusion",
+              "description": "Java counts positions from zero.\n0 is the first position in a string, 1 is the second, 2 is the third ..."
+            },{
+              "title": "chatAt() method",
+              "description": "You can use the charAt() method to access a character at a specific position in a string:",
+              "example": "String txt = \"Hello\";\nSystem.out.println(txt.charAt(0));  // H\nSystem.out.println(txt.charAt(4));  // o"
+            },{
+              "title": "Comparing Strings",
+              "description": "To compare two strings, you can use the equals() method:",
+              "example": "String txt1 = \"Hello\";\nString txt2 = \"Hello\";\n\nString txt3 = \"Greetings\";\nString txt4 = \"Great things\";\n\nSystem.out.println(txt1.equals(txt2));  // true\nSystem.out.println(txt3.equals(txt4));  // false"
+            },{
+              "title": "Removing Whitespace",
+              "description": "The trim() method removes whitespace from the beginning and the end of a string:",
+              "example": "String txt = \"   Hello World   \";\nSystem.out.println(\"Before: [\" + txt + \"]\"); // [ Hello World ] \nSystem.out.println(\"After:  [\" + txt.trim() + \"]\") // [Hello World]; "
+            },{
+              "title": "String Concatenation",
+              "description": "The + operator can be used between strings to combine them. This is called concatenation:",
+              "example": "String firstName = \"John\";\nString lastName = \"Doe\";\nSystem.out.println(firstName + \" \" + lastName); "
+            },{
+              "title": "conclusion",
+              "description": "Note that we have added an empty text (\" \") to create a space between firstName and lastName on print."
+            },
+            {
+              "title": "The concat() Method",
+              "description": "You can also use the concat() method to concatenate strings:",
+              "example": "String firstName = \"John \";\nString lastName = \"Doe\";\nSystem.out.println(firstName.concat(lastName));"
+            },
+            {
+              "title": "note",
+              "description": "Note: While you can use concat() to join multiple strings, most developers prefer the + operator because it is shorter and easier to read."
+            }, {
+              "title": "Java Special Characters",
+              "description": "Because strings must be written within quotes, Java will misunderstand this string, and generate an error:",
+              "example": "//The sequence \\\"  inserts a double quote in a string: \nString txt = \"We are the so-called \\\"Vikings\\\" from the north.\"; \n//The sequence \\'  inserts a single quote in a string: \nString txt = \"It\\'s alright.\";\n//The sequence \\\\  inserts a single backslash in a string:\nString txt = \"The character \\\\ is called backslash.\";"
+            }, {
+              "title": "note",
+              "description": "Note: Most of these escape codes are rarely used in modern programming. The most common ones are \\n (new line), \\\" (double quote), and \\\\ (backslash)."
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "title": "Java Math",
+          "description": "The Java Math class has many methods that allows you to perform mathematical tasks on numbers.",
+          "time": "10 min",
+          "level": "Beginner",
+          "subtopics": [
+            {
+              "title": "Math.max(x,y)",
+              "description": "The Math.max(x,y) method can be used to find the highest value of x and y:",
+              "example": "Math.max(5, 10);"
+            }, {
+              "title": "Math.min(x,y)",
+              "description": "The Math.min(x,y) method can be used to find the lowest value of x and y:",
+              "example": "Math.min(5, 10);"
+            }, {
+              "title": "Math.sqrt(x)",
+              "description": "The Math.sqrt(x) method returns the square root of x:",
+              "example": "Math.sqrt(64);"
+            }, {
+              "title": "Math.abs(x)",
+              "description": "The Math.abs(x) method returns the absolute (positive) value of x:",
+              "example": "Math.abs(-4.7);"
+            }, {
+              "title": "Math.pow(x, y)",
+              "description": "The Math.pow(x, y) method returns the value of x raised to the power of y:",
+              "example": "Math.pow(2, 8);  // 256.0"
+            },
+            {
+              "title": "note",
+              "description": "Note: Math.pow(2, 8) means 2 multiplied by itself 8 times:\n2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 = 256\n\nNote: The Math.pow() method always returns a double, even if the result is a whole number. For example, Math.pow(2, 8) returns 256.0 (not 256)."
+            },{
+              "title": "Rounding Methods",
+              "description": "Java has several methods for rounding numbers:\n\n\t• Math.round(x) - rounds to the nearest integer\n\t• Math.ceil(x) - rounds up (returns the smallest integer greater than or equal to x)\n\t• Math.floor(x) - rounds down (returns the largest integer less than or equal to x)",
+              "example": "Math.round(4.6);  // 5\nMath.ceil(4.1);   // 5.0\nMath.floor(4.9);  // 4.0"
+            },{
+              "title": "Random Numbers",
+              "description": "Math.random() returns a random number between 0.0 (inclusive), and 1.0 (exclusive):\n\nMath.random() returns a random number between 0.0 (inclusive), and 1.0 (exclusive):",
+              "example": "int randomNum = (int)(Math.random() * 101);  // 0 to 100"
+            },
+            {
+              "title": "note",
+              "description": "Note: Math.random() returns a double. To get an integer, you need to cast it with (int)."
+            }
+          ]
+        },
+
+        {
+          "id": 11,
+          "title": "Java Booleans",
+          "description": "A Data Types that only have two values",
+          "time": "10 min",
+          "level": "Beginner",
+          "subtopics": [
+            {
+              "title": "Java Booleans",
+              "description":  "Very often in programming, you will need a data type that can only have one of two values, like:\n\n\t• YES / NO\n\t• ON / OFF\n\t• TRUE / FALSE\nFor this, Java has a boolean data type, which can store true or false values."
+            },
+            {
+              "title": "note",
+              "description": "The name boolean comes from George Boole, a mathematician who first defined the logic system used in computers today."
+            }, {
+              "title": "Boolean Values",
+              "description":  "A boolean type is declared with the boolean keyword and can only take the values true or false:",
+              "example": "boolean isJavaFun = true;\nboolean isFishTasty = false;\nSystem.out.println(isJavaFun);    // Outputs true\nSystem.out.println(isFishTasty);  // Outputs false"
+            }, {
+              "title": "Boolean Expressions",
+              "description":  "A boolean expression returns a boolean value: true or false.\n\nThis is useful to build logic and make decisions in programs.\n\nFor example, you can use a comparison operator, such as the greater than (>) operator, to find out if an expression (or a variable) is true or false:",
+              "example": "int x = 10;\nint y = 9;\nSystem.out.println(x > y); // returns true, because 10 is greater than 9"
+            },{
+              "description": "In the examples below, we use the equal to (==) operator to evaluate an expression:",
+              "example": "int x = 10;\nSystem.out.println(x == 10); // returns true, because the value of x is equal to 10 \n\nSystem.out.println(10 == 15); // returns false, because 10 is not equal to 15"
+            },{
+              "title": "Real Life Example",
+              "description":  "Let's think of a \"real life example\" where we need to find out if a person is old enough to vote.\n\nIn the example below, we use the >= comparison operator to find out if the age (25) is greater than OR equal to the voting age limit, which is set to 18:",
+              "example": "int myAge = 25;\nint votingAge = 18;\nSystem.out.println(myAge >= votingAge);"
+            },{
+              "title": "note",
+              "description": "Booleans are the basis for all Java comparisons and conditions.\n\nYou will learn more about conditions (if...else) in the next chapter."
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "title": "Java If ... Else",
+          "description": "Conditions and if statements let you control the flow of your program.",
+          "time": "20 min",
+          "level": "Beginner",
+          "subtopics": [
+            {
+              "title": "Java Conditions and If Statements",
+              "description": "Conditions and if statements let you control the flow of your program - deciding which code runs, and which code is skipped.\n\nThink of it like real life: If it rains, take an umbrella. Otherwise, do nothing.\n\nEvery if statement needs a condition that results in true or false.\n\nThis means if statements work hand-in-hand with boolean values:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tboolean isRaining = true;\n\n\t\tif (isRaining) {\n\t\t\t  System.out.println(\"Bring an umbrella!\");\n\t\t} \n\t} \n}",
+              "points": [
+                {
+                  "title": "Comparison operators",
+                  "description": "\t• Less than: a < b\nLess than or equal to: a <= b\n\t• Greater than: a > b\n\t• Greater than or equal to: a >= b\n\t• Equal to: a == b\n\t• Not equal to: a != b\nYou can use these conditions to perform different actions for different decisions"
+                },
+                {
+                  "title": "Java has the following conditional statements:",
+                  "description": "\t• Use if to specify a block of code to be executed, if a specified condition is true\n\t• Use else to specify a block of code to be executed, if the same condition is false\n\t• Use else if to specify a new condition to test, if the first condition is false\n\t• Use switch to specify many alternative blocks of code to be executed"
+                }
+              ]
+            }, {
+              "title": "The if Statement",
+              "description": "The if statement specifies a block of code to be executed if a condition is true:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tif (condition) {\n\t\t\t  // block of code to be executed if the condition is true\n\t\t} \n\t} \n}"
+            }, {
+              "title": "note",
+              "description": "The condition inside the if statement must result in a boolean value - it can be either a boolean expression (like x > y) or a boolean variable (like isLightOn).\n\nAlso note that if is in lowercase letters. Uppercase letters (If or IF) will generate an error."
+            }, {
+              "description": "In the example below, we test two values to find out if 20 is greater than 18. If the condition is true, print some text:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint x = 20, y = 18; \n\t\tif (x > y) {\n\t\t\t  System.out.println|(\"x is greater than y \");\n\t\t} \n\t} \n}"
+            },{
+              "title": "Example explained",
+              "description": "In the example above we use two variables, x and y, to test whether x is greater than y (using the > operator). As x is 20, and y is 18, and we know that 20 is greater than 18, we print to the screen that \"x is greater than y\".\n\nComparison is also often used to check if two values are equal, using the == operator:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint x = 20, y = 20; \n\t\tif (x == y) {\n\t\t\t  System.out.println|(\"x is equal to y \");\n\t\t} \n\t} \n}"
+            },{
+              "title": "Using Boolean Variables",
+              "description": "You can also test boolean variables directly in an if statement:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tboolean isLightOn = true; \n\t\tif (isLightOn) {\n\t\t\t  System.out.println|(\"Light is on.\");\n\t\t} \n\t} \n}"
+            },{
+              "title": "note",
+              "description": "Note: Writing if (isLightOn) is the same as writing if (isLightOn == true), but shorter and easier to read.\n\nHere is the same example with the value false to see that the program continues even when the code block does not run:"
+            },{
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tboolean isLightOn = false; \n\t\tif (isLightOn) {\n\t\t\t  System.out.println|(\"Light is on.\"); \n\t\tSystem.out.println(\"This line runs no matter what, because it is outside the if statement.\");\n\t\t} \n\t} \n}"
+            },{
+              "title": "If Without Braces",
+              "description": "If an if statement has only one line of code, you can write it without curly braces { }:",
+              "code": "class Main { \n\t public static void main(String[] args) {\n\t\tif (20 > 18) \n\t\t\t  System.out.println|(\"20 is greater than 18\"); \n\t} \n}"
+            },{
+              "title": "Potential Problem",
+              "description": "Without braces, only the first line after the if belongs to it. Any other lines will run no matter what, which can lead to unexpected results:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint x = 20, y = 18; \n\t\tif (x > y) \n\t\t\t  System.out.println(\"x is greater than y\");  // Belongs to if \n\t\t\t System.out.println(\"This line runs no matter what (not part of the if statement)\"); \n\t} \n}"
+            },{
+              "title": "note",
+              "description": "Tip: Always using braces { } makes your code clearer, easier to read, and prevents subtle bugs."
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "title": "Java Else",
+          "description": "In this lesson you will learn how to handle when the if statement if false",
+          "time": "15 min",
+          "level": "Beginner",
+          "subtopics": [
+            {
+              "title": "The else Statement",
+              "description": "The else statement lets you run a block of code when the condition in the if statement is false.",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tboolean isRaining = false; \n\t\tif (isLightOn) {\n\t\t\t  System.out.println(\"Light is on.\"); \n\t\t} else { \n\t\t\t System.out.println(\"No rain today, no need for an umbrella!\"); \n\t\t}\n\t} \n}"
+            },
+            {
+              "title": "Example Explain",
+              "description": "Since isRaining is false, the condition inside the if statement is not met. That means the if block is skipped, and the else block runs instead, printing \"No rain today, no need for an umbrella!\"."
+            },{
+              "title": "note",
+              "description": "• else does not have a condition - it runs when the if condition is false.\n• Do not put a semicolon right after if (condition). That would end the statement early and make else behave unexpectedly."
+            },{
+              "title": "The else if Statement",
+              "description": "Use the else if statement to specify a new condition if the first condition is false.",
+              "syntax": "if (condition1) {\n  // block of code to be executed if condition1 is true\n} else if (condition2) {\n  // block of code to be executed if the condition1 is false and condition2 is true\n} else {\n  // block of code to be executed if the condition1 is false and condition2 is false\n}",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint weather = 2; // 1 = raining, 2 = sunny, 3 = cloudy \n\t\tif (weather == 1) {\n\t\t\t  System.out.println(\"Bring an umbrella.\"); \n\t\t} else if (weather == 2) { \n\t\t\t System.out.println(\"Wear sunglasses.\"); \n\t\t} else { \n\t\t\tSystem.out.println(\"Just go outside normally.\"); \n\t\t}\n\t} \n}"
+            },{
+              "title": "Example Explain",
+              "description": "Since weather is 2, the first condition (weather == 1) is not met, so the if block is skipped. The program then checks the else if condition (weather == 2), which is true. That means the else if block runs and prints \"Wear sunglasses.\"."
+            },{
+              "title": "Java Short Hand If...Else (Ternary Operator)",
+              "description": "There is also a short-hand if else, which is known as the ternary operator because it consists of three operands.\n\nIt can be used to replace multiple lines of code with a single line, and is most often used to replace simple if else statements:",
+              "syntax": "variable = (condition) ? expressionTrue :  expressionFalse;",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint weather = 2; // 1 = raining, 2 = sunny, 3 = cloudy \n\t\tString result =  (weather == 1) ? \"Raining\" : (weather == 2) ? \"Sunny\" : \"Cloudy\";; \n\t\tSystem.out.println(result); \n\t} \n}"
+            },
+            {
+              "title": "note",
+              "description": "Tip: Use the ternary operator for short, simple choices. For longer or more complex logic, the regular if...else is easier to read."
+            },{
+              "title": "Java Nested If",
+              "description": "You can also place an if statement inside another if. This is called a nested if statement.\n\nA nested if lets you check for a condition only if another condition is already true.",
+              "syntax": "if (condition1) {\n\t  // code to run if condition1 is true\n\t  if (condition2) {\n\t\t    // code to run if both condition1 and condition2 are true\n\t  }\n}"
+            },{
+              "title": "Example",
+              "description": "In this example, we first check if x is greater than 10. If it is, we then check if y is greater than 20:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint x = 15, y = 20;  \n\t\tif (x > 10) { \n\t\t\tSystem.out.println(\"x is greater than 10\"); \n\t\t\t// Nested if \n\t\t\tif (y > 20) { \n\t\t\t\tSystem.out.println(\"y is also greater than 20\"); \n\t\t\t} \n\t\t} \n\t} \n}"
+            },{
+              "title": "Real-Life Example",
+              "description": "Nested if statements are useful when you need to test multiple conditions that depend on each other. For example, checking if a person is old enough to vote, and if they are a citizen:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint age = 15; \n\t\tboolean isCitizen = true;  \n\t\tif (age >= 18) { \n\t\t\t System.out.println(\"Old enough to vote.\"); \n\t\t\tif (isCitizen) { \n\t\t\t\tSystem.out.println(\"And you are a citizen, so you can vote!\"); \n\t\t\t } else {\n\t\t\t\tSystem.out.println(\"But you must be a citizen to vote.\"); \n\t\t\t} \n\t\t } else { \n\t\t\tSystem.out.println(\"Not old enough to vote.\"); \n\t\t} \n\t} \n}"
+            },{
+              "title": "note",
+              "description": "• You can nest as many if statements as you want, but avoid making the code too deep - it can become hard to read.\n• Nested if is often used together with else and else if for more complex decision making."
+            },{
+              "title": "Java Logical Operators in Conditions",
+              "description": "You can combine or reverse conditions using logical operators. These work together with if, else, and else if to build more complex decisions.\n\n\t• && (AND) - all conditions must be true\n\t• || (OR) - at least one condition must be true\n\t• ! (NOT) - reverses a condition (true = false, false = true)"
+            },{
+              "title": "AND (&&)",
+              "description": "Use AND (&&) when both conditions must be true:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint a = 200, b = 33, c = 500; \n\t\tif (a > b && c > a) {\n\t\t\t  System.out.println(\"Both conditions are true\");\n\t\t} \n\t} \n}"
+            },{
+              "title": "Real-Life Example",
+              "description": "In real programs, logical operators are often used for access control. For example, to get access to a system, there are specific requirements:\n\nYou must be logged in, and then you either need to be an admin, or have a high security clearance (level 1 or 2):",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint securityLevel = 3; // 1 == highest \n\t\tboolean isLoggedIn = true, isAdmin = false;  \n\t\tif (isLoggedIn && (isAdmin || securityLevel <= 2)) { \n\t\t\t System.out.println(\"Access granted\");  \n\t\t } else { \n\t\t\tSystem.out.println(\"Access denied\"); \n\t\t} \n\t} \n}"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "title": "Java Switch",
+          "description": "You can also use switch statement",
+          "time": "15 min",
+          "level": "Beginner",
+          "subtopics": [
+            {
+              "title": "Java Switch Statements",
+              "description": "Instead of writing many if..else statements, you can use the switch statement.\n\nThink of it like ordering food in a restaurant: If you choose number 1, you get Pizza. If you choose 2, you get a Burger. If you choose 3, you get Pasta. Otherwise, you get nothing. \n\nThe switch statement selects one of many code blocks to be executed:",
+              "syntax": "switch(expression) {\n\t  case x:\n\t\t    // code block\n\t\t    break;\n\t  case y:\n\t\t    // code block\n    \t\tbreak;\n\t  default:\n \t\t   // code block\n}"
+            },{
+              "title": "Explained",
+              "description": "This is how it works:\n\n\t• The switch expression is evaluated once.\n\t• The result is compared with each case value.\n\t• If there is a match, the matching block of code runs.\n\t• The break statement stops the switch after the matching case has run.\n\t• The default statement runs if there is no match.\nThe example below uses the weekday number to calculate the weekday name:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint day = 3; \n\t\tswitch (day) { \n\t\t\t case 1: \n\t\t\t\tSystem.out.println(\"Monday\"); \n\t\t\t case 2: \n\t\t\t\tSystem.out.println(\"Tuesday\"); \n\t\t\t case 3: \n\t\t\t\tSystem.out.println(\"Wednesday\"); \n\t\t\t case 4: \n\t\t\t\tSystem.out.println(\"Thursday\"); \n\t\t\t case 5: \n\t\t\t\tSystem.out.println(\"Friday\"); \n\t\t\t case 6: \n\t\t\t\tSystem.out.println(\"Saturday\"); \n\t\t\t case 7: \n\t\t\t\tSystem.out.println(\"Sunday\");  \n\t\t} \n\t} \n}"
+            },{
+              "title": "The Break keyword",
+              "description": "When Java reaches a break keyword, it breaks out of the switch block. \n\nThis will stop the execution of more code and case testing inside the block. \n\nWhen a match is found, and the job is done, it's time for a break. There is no need for more testing."
+            },{
+              "title": "note",
+              "description": "A break can save a lot of execution time because it \"ignore\" the execution of all the rest of the code in the switch block."
+            },{
+              "title": "The default keyword",
+              "description": "The default keyword specifies some code to run if there is no case match:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint day = 3; \n\t\tswitch (day) {  \n\t\t\t case 3: \n\t\t\t\tSystem.out.println(\"Wednesday\"); \n\t\t\tbreak; \n\t\t\t case 4: \n\t\t\t\tSystem.out.println(\"Thursday\");\n\t\t\tbreak;  \n\t\t\t case 5: \n\t\t\t\tSystem.out.println(\"Friday\");\n\t\t\tbreak;  \n\t\t\t default: \n\t\t\t\tSystem.out.println(\"Invalid input\");  \n\t\t} \n\t} \n}"
+            },{
+              "title": "note",
+              "description": "Note that if the default statement is used as the last statement in a switch block, it does not need a break."
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "title": "Java While Loop",
+          "description": "Loops can execute a block of code",
+          "time": "20 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Loops",
+              "description": "Loops can execute a block of code as long as a specified condition is true. \n\nLoops are handy because they save time, reduce errors and they make code more readable."
+            }, {
+              "title": "Java While Loop",
+              "description": "The while loop repeats a block of code as long as the specified condition is true;",
+              "syntax": "while(condition) {\n\t // code of block to be executed \n}"
+            },{
+              "title": "Example",
+              "description": "In the example below, the code in the loop will run again and again, as long as a variable (i) is less than 5:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint i = 0; \n\t\twhile (i < 5) {  \n\t\t\tSystem.out.println(i);  \n\t\t\ti++;\n\t\t} \n\t} \n}"
+            },{
+              "title": "note",
+              "description": "Note: Do not forget to increase the variable used in the condition (i++), otherwise the loop will never end! \n\nDo you wonder why we used the letter i in the example above? It's a counter variable and a common choice in simple loops because it's shot, traditional, and stands fo 'index' of 'iterator'."
+            },{
+              "title": "While Loop with false condition",
+              "description": "In the previous example, the condition was true at the start, so the loop ran one or more times, But if the condition is false at the beginning, the code inside the loop will never run:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint i = 10; \n\t\twhile (i < 5) {  \n\t\t\tSystem.out.println(\"This will never reach at 10\");  \n\t\t\ti++;\n\t\t} \n\t} \n}"
+            },{
+              "title": "note",
+              "description": "Note: A while loop may never run if the condition is false from the start. In the next chapter, you will learn about the do while loop, which always runs the code at least once before checking the condition."
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "title": "Java Do/While Loop",
+          "description": "The do/while is loop is a variant of the while loop.",
+          "time": "20 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "The Do/While Loop",
+              "description": "The 'Do/While Loop' is a variant of the while loop. This loop will execute the code block once, before checking if the condition is true. Then it will repeat the loop as long as the condition is true",
+              "syntax": "do { \n\t // code block to be executed \n } while(condition);"
+            },{
+              "title": "Do/While Example",
+              "description": "The example below uses a do/while loop. The loop will always be executed at least once, even if the condition is false, because the code block is executed before the condition is tested.",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint i = 0; \n\t\tdo{  \n\t\t\tSystem.out.println(i);  \n\t\t\ti++;\n\t\t} \n\twhile ( i < 5 ); \n\t} \n}"
+            },{
+              "title": "note",
+              "description": "Do not forget to increase the variable used in the condition (i++), otherwise the loop will never end!"
+            },{
+              "title": "Condition is false from the start",
+              "description": "In the while loop chapter, we saw that if the condition is false at the beginning, the loop never runs at all. \n\nThe do/while loop is different: it will always run the code block at least once, even if the condition is false from the start. \n\nIn the example below, the variable i starts at 10, so i < 5 is false immediately. Still, the loop runs once before checking the condition: ",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint i = 10; \n\t\tdo{  \n\t\t\tSystem.out.println(\"i is \" + i);  \n\t\t\ti++;\n\t\t} \n\twhile ( i < 5 ); \n\t} \n}"
+            },{
+              "title": "note",
+              "description": "Summary: A do/while loop always runs at least once, even if the condition id false at the start. This is the key difference from a while loop, which would skip the code block completely in the same situation. \n\nThis behavior makes do/while useful when you want something to happen at least once, such as showing a message or asking the user for input"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "title": "Java For Loop",
+          "description": "Execute a block of code using for loop",
+          "time": "25 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java For Loop",
+              "description": "When you know exactly how many times you want to loop through a block of code, use the for loop instead of a while loop: ",
+              "syntax": "for(statement 1; statement 2; statement 3;) { \n\t // code block to be executed \n } "
+            },
+            {
+              "title": "Explanation",
+              "description": "Statement 1 is executed (one time) before the execution of the code block\nStatement 2 defines the condition for executing the code block\nStatement 3 is executed (every time) after the code block has been executed. "
+            },{
+              "title": "Print numbers",
+              "description": "The example below will print the numbers 0 to 4",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tfor(int i = 0; i < 5; i++) { \n\t\t\tSystem.out.println(i); \n\t\t} \n\t} \n}"
+            },{
+              "title": "Explanation",
+              "description": "• Statement 1 sets a variable before the loop starts: int i = 0; \n• Statement 2 defines the condition for the loop to run: i < 5;. If the condition id true, the loop will run again; if it id false, the loop ends. \n• Statements 3 increases a value each time the code block has run: i++;"
+            },{
+              "title": "For Loop With False Condition",
+              "description": "Just like a while loop, a for loop may also never run. If the condition is false right from the start, the code inside the loop will be skipped entirely:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tfor(int i = 10; i < 5; i++) { \n\t\t\tSystem.out.println(\"This will never be printed\"); \n\t\t} \n\t} \n}"
+            },{
+              "title": "Nested Loops",
+              "description": "It is also possible to place a loop inside another loop. This is called a nested loop.\n\nThe \"inner loop\" will be executed one time for each iteration of the \"outer loop\":",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\t// Outer loop \n\t\tfor(int i = 1; i <= 2; i++) { \n\t\t\tSystem.out.println(\"Outer Values: \" + i); // Executes 2 times \n\n\t\t\t// Inner loop \n\t\t\tfor(int j = 1; j <= 3; j++) { \n\t\t\t\tSystem.out.println(\"Inner values: \" + j); // Executes 6 to times (2 * 3) \n\t\t\t } \n\t\t} \n\t\t} \n\t} \n}"
+            },{
+              "title": "Multiplication Table Example",
+              "description": "This example uses nested loops to print a simple multiplication table (1 to 3):",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\t// Outer loop \b\t\tfor(int i = 1; i <= 3; i++) { \n\n\t\t\t// Inner loop \n\t\t\tfor(int j = 1; j <= 3; j++) { \n\t\t\t\tSystem.out.print(i * j + \" \");  \n\t\t\t } System.out.println(); \n\t\t} \n\t\t} \n\t} \n}"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "title": "Java For Each Loop",
+          "description": "for-each loop",
+          "time": "20 min",
+          "level": "intermediate",
+          "subtopics": [
+          {
+            "title": "The for-each Loop",
+            "description": "There is also a \"for-each\" loop, which is used exclusively to loop through elements in an array (or other data structures):",
+            "syntax": "for(type variableName : arrayName) { \n\t // code block to be executed \n } "
+          },
+            {
+              "title": "Example",
+              "description": "The for-each loop is simpler and more readable than a regular for loop, since you don't need a counter (like i < array.length).\n\nThe following example prints all elements in the cars array:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\t String[] cars = {\"Volvo\", \"BMW\", \"Ford\"}; \n\t\tfor(String car : cars) { \n\n\t\t\tSystem.out.println(car); \n\t\t} \n\t} \n}"
+            },{
+              "title": "Example for integer",
+              "description": "Here is a similar example with numbers. We create an array of integers and use a for-each loop to print each value:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\t int[] numbers = {10, 20, 30, 40}; \n\t\tfor(int number : numbers) { \n\n\t\t\tSystem.out.println(number); \n\t\t} \n\t} \n}"
+            },{
+              "title": "note",
+              "description": "Note: Don't worry if you don't fully understand arrays yet. You will learn more about them in the Java Arrays chapter."
+            }
+        ]
+        },
+        {
+          "id": 19,
+          "title": "Java Break and Continue",
+          "description": "Break and Continue can be useful in looping",
+          "time": "20 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Break",
+              "description": "You have already seen the break statement used in an earlier chapter of this tutorial. It was used to \"jump out\" of a switch statement.\n\nThe break statement can also be used to jump out of a loop.\n\nThis example stops the loop when i is equal to 4:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tfor(int i = 0; i < 5; i++) { \n\t\t\tif(i == 2) { \n\t\t\t\tbreak; \n\t\t\t} System.out.println(i); \n\t\t} \n\t} \n}"
+            },
+            {
+              "title": "Continue",
+              "description": "The continue statement breaks one iteration (in the loop), if a specified condition occurs, and continues with the next iteration in the loop.\n\nThis example skips the value of 4:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tfor(int i = 0; i < 5; i++) { \n\t\t\tif(i == 2) { \n\t\t\t\tcontinue; \n\t\t\t} System.out.println(i); \n\t\t} \n\t} \n}"
+            },
+            {
+              "title": "note",
+              "description": "Good to Remember:\n\n\t\t• break = stop the loop completely.\n\t\t• continue = skip this round, but keep looping."
+            },{
+              "title": "Combining Break and Continue",
+              "description": "You can also combine break and continue.\n\nThis example skips printing 2 and stops the loop at 4:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tfor(int i = 0; i < 5; i++) { \n\t\t\tif(i == 2) { \n\t\t\t\tcontinue; \n\t\t\t}if(i == 4) {\n\t\t\t\tbreak; \n\t\t\t} System.out.println(i); \n\t\t} \n\t} \n}"
+            },{
+              "title": "note",
+              "description": "Note: Don't worry if you don't fully understand the example above. It uses an array (int[] numbers = {3, -1, 7, 0, 9};) to store the numbers, and you will learn more about arrays in the next chapter."
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "title": "Java Arrays",
+          "description": "Arrays use to store multiple values in a single variable",
+          "time": "30 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java Arrays",
+              "description": "Arrays are used to store multiple values in a single variable, instead of declaring separate variables for each value.\n\nTo declare an array, define the variable type with square brackets [ ] :",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tString[] names; \n\t} \n}"
+            },
+            {
+              "title": "Arrays of String and Integer",
+              "description": "We have now declared a variable that holds an array of strings. To insert values to it, you can place the values in a comma-separated list, inside curly braces { }:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tString[] names = {\"John\", \"Alex\", \"Jomarie\"}; \n\t\tint numbers[] = {10, 20, 30, 40, 50}; \n\t} \n}"
+            },
+            {
+              "title": "Access the Elements of an Array",
+              "description": "You can access an array element by referring to the index number.\n\nThis statement accesses the value of the first element in cars:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tString[] names = {\"John\", \"Alex\", \"Jomarie\"}; \n\t\tSystem.out.println(names[0]); \n\t} \n}"
+            },{
+              "title": "Change an Array Element",
+              "description": "To change the value of a specific element, refer to the index number:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tString[] names = {\"John\", \"Alex\", \"Jomarie\"};\n\t\tnames[1] = \"Aldren\"; \n\t\tSystem.out.println(names[1]); // now the outputs Aldren instead of Alex \n\t} \n}"
+            },{
+              "title": "Array Length",
+              "description": "To find out how many elements an array has, use the length property:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tString[] names = {\"John\", \"Alex\", \"Jomarie\"}; \n\t\tSystem.out.println(names.length); \n\t} \n}"
+            },{
+              "title": "The new Keyword",
+              "description": "You can also create an array by specifying its size with new. This makes an empty array with space for a fixed number of elements, which you can fill later:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tString[] names = new String[3]; \n\t\tnames[0] = \"John\";  \n\t\tnames[1] = \"Aldren\"; \n\t\tnames[2] = \"Jomarie\"; \n\n\t\tSystem.out.println(names[1]); \n\t} \n}"
+            },{
+              "title": "note",
+              "description": "Note: You cannot write new String[3] {\"John\", \"Aldren\", \"Jomarie\"}.\n\nIn Java, when using new, you either:\n\n\t• Use new String[3] to create an empty array with 3 slots, and then fill them later\n\t• Or use new String[] {\"John\", \"Aldren\", \"Jomarie\"} (without specifying the number of elements) to create the array and assign values at the same time\nTip: The shortcut syntax is most often used when the values are known at the start. Use new with a size when you want to create an empty array and fill it later."
+            }, {
+              "title": "Loop Through an Array",
+              "description": "You can loop through the array elements with the for loop, and use the length property to specify how many times the loop should run.\n\nThis example creates an array of strings and then uses a for loop to print each element, one by one:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tString[] names = {\"John\", \"Alex\", \"Jomarie\"}; \n\n\t\tfor (int i = 0; i < names.length; i++) { \n\t\t\tSystem.out.println(names[i]); \n\t\t} \n\t} \n}"
+            }, {
+              "title": "Calculate the Sum of Elements",
+              "description": "Now that you know how to work with arrays and loops, let's use them together to calculate the sum of all elements in an array:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint[] numbers = {1, 3, 5, 7}; \n\t\tint sum = 0; \n\n\t\tfor (int i = 0; i < numbers.length; i++) { \n\t\t\tsum += numbers[i]; \n\t\t} System.out.println(sum); \n\t} \n}"
+            },{
+              "title": "Loop Through an Array with For-Each",
+              "description": "There is also a \"for-each\" loop, which is used exclusively to loop through elements in an array (or other data structures):\n\nThe colon (:) is read as \"in\". So you can read the loop as: \"for each variable in array\".\n\nThe following example uses a for-each loop to print all elements in the cars array:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint[] numbers = {1, 3, 5, 7}; \n\t\tint sum = 0; \n\n\t\tfor (int num : numbers) { \n\t\t\tSystem.out.println(num); \n\t\t}  \n\t} \n}"
+            },{
+              "title": "note",
+              "description": "Note: The for-each loop is great when you only need to read elements. If you want to change the elements later, or keep track of their index, use a regular for loop instead."
+            }, {
+              "title": "Multidimensional Arrays",
+              "description": "A multidimensional array is an array that contains other arrays.\n\nYou can use it to store data in a table with rows and columns.\n\nTo create a two-dimensional array, write each row inside its own curly braces:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint[][] numbers = {{1, 3, 5, 7}, {2, 4, 5, 6}}; \n\t} \n}"
+            },{
+              "title": "Access Elements",
+              "description": "To access an element of a two-dimensional array, you need two indexes: the first for the row, and the second for the column.\n\nRemember: Array indexes start at 0. That means row 0 is the first row, and column 0 is the first column. (So row index 1 is the second row, and column index 2 is the third column.)\n\nThis statement accesses the element in the second row (index 1) and third column (index 2) of the myNumbers array:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint[][] numbers = {{1, 3, 5, 7}, {2, 4, 5, 6}}; \n\t\tSystem.out.println(numbers[1][0]);  \n\t} \n}"
+            },{
+              "title": "Change Element Values",
+              "description": "You can overwrite an existing element using the same two-index notation (row, then column):",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint[][] numbers = {{1, 3, 5, 7}, {2, 4, 5, 6}};\n\t\tnumbers[1][2] = 10; \n\t\tSystem.out.println(numbers[1][2]);  \n\t} \n}"
+            },{
+              "title": "Rows and Columns (Lengths)",
+              "description": "You can use length to get the number of rows, and myNumbers[row].length for the number of columns in a given row:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint[][] numbers = {{1, 3, 5, 7}, {2, 4, 5, 6}}; \n\t\tSystem.out.println(\"Rows: \" + numbers.length); \n\t\tSystem.out.println(\"Cols in row 0: \" + numbers[0].length); \n\t\tSystem.out.println(\"Cols in row 1: \" + numbers[1].length);  \n\t} \n}"
+            },{
+              "title": "Loop Through a Multidimensional Array",
+              "description": "Use a for loop inside another for loop to visit every element (row by row):",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint[][] numbers = {{1, 3, 5, 7}, {2, 4, 5, 6}}; \n\n\t\tfor( int row = 0; row < numbers.length; row++) { \n\t\t\tfor( int col = 0; col < numbers[row].length; col++) { \n\t\t\t\tSystem.out.println(\"Numbers[\" + row + \"][\" + col + \"] = \" + numbers[row][col]); \n\t\t\t} \n\t\t} \n\t} \n}"
+            },{
+              "title": "Use for-each loop",
+              "description": "Or use a for-each loop in both levels, which many find easier to read:",
+              "code": "class Main { \n\t public static void main(String[] args) { \n\t\tint[][] numbers = {{1, 3, 5, 7}, {2, 4, 5, 6}}; \n\n\t\tfor(int[] row : numbers) { \n\t\t\tfor(int num : row) { \n\t\t\t\tSystem.out.println(num); \n\t\t\t} \n\t\t} \n\t} \n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Java Methods",
+      "description": "A method is a block of code which only runs when it is called.",
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Java Methods",
+          "description": "A method is a block of code which only runs when it is called.",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java Methods",
+              "description": "A method is a block of code which only runs when it is called.\n\nYou can pass data, known as parameters, into a method.\n\nMethods are used to perform certain actions, and they are also known as functions.\n\nWhy use methods? To reuse code: define the code once, and use it many times."
+            },{
+              "title": "Create a Method",
+              "description": "A method must be declared within a class. It is defined with the name of the method, followed by parentheses (). Java provides some pre-defined methods, such as System.out.println(), but you can also create your own methods to perform certain actions:",
+              "syntax": "public class Main {\n\t  static void myMethod() {\n\t\t    // code to be executed\n\t  }\n}",
+              "points": [
+                {
+                  "description": "\t• myMethod() is the name of the method\n\t• static means that the method belongs to the Main class and not an object of the Main class. You will learn more about objects and how to access methods through objects later in this tutorial.\n\t• void means that this method does not have a return value. You will learn more about return values later in this chapter"
+                }
+              ]
+            },
+            {
+              "title": "Call a Method",
+              "description": "To call a method in Java, write the method's name followed by two parentheses () and a semicolon;\n\nIn the following example, myMethod() is used to print a text (the action), when it is called:\n\nInside main, call the myMethod() method:",
+              "code": "public class Main {\n\t  static void myMethod() {\n\t\t    System.out.println(\"I just got executed!\");\n\t  }\n\n\t  public static void main(String[] args) {\n\t\t    myMethod();\n  \t}\n}\n\n// Outputs \"I just got executed!\""
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Java Method Parameters",
+          "description": "Learn how to be passed to methods as a parameter and it act as variables inside the method",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Parameters and Arguments",
+              "description": "Parameters are specified after the method name, inside the parentheses. You can add as many parameters as you want, just separate them with a comma.\n\nThe following example has a method that takes a String called fname as parameter. When the method is called, we pass along a first name, which is used inside the method to print the full name:",
+              "code": "public class Main {\n\t  static void myMethod(String fname) {\n\t\t    System.out.println(fname + \" Refsnes\");\n\t  }\n\n\t  public static void main(String[] args) {\n\t\t    myMethod(\"Liam\");\n\t\t    myMethod(\"Jenny\");\n\t\t    myMethod(\"Anja\");\n\t  }\n}\n// Liam Refsnes\n// Jenny Refsnes\n// Anja Refsnes"
+            },
+            {
+              "title": "note",
+              "description": "When a parameter is passed to the method, it is called an argument. So, from the example above: fname is a parameter, while Liam, Jenny and Anja are arguments."
+            },
+            {
+              "title": "Multiple Parameters",
+              "description": "You can have as many parameters as you like",
+              "code": "public class Main {\n\t  static void myMethod(String fname, int age) {\n \t\t   System.out.println(fname + \" is \" + age);\n\t  }\n\n\t  public static void main(String[] args) {\n\t\t    myMethod(\"Liam\", 5);\n\t\t    myMethod(\"Jenny\", 8);\n\t\t    myMethod(\"Anja\", 31);\n\t  }\n}\n\n// Liam is 5\n// Jenny is 8\n// Anja is 31"
+            }, {
+              "title": "note",
+              "description": "Note that when you are working with multiple parameters, the method call must have the same number of arguments as there are parameters, and the arguments must be passed in the same order."
+            }, {
+              "title": "A Method with If...Else",
+              "description": "It is common to use if...else statements inside methods:",
+              "code": "public class Main {\n\n\t// Create a checkAge() method with an integer variable called age\n\tstatic void checkAge(int age) {\n\n\t\t// If age is less than 18, print \"access denied\"\n\t\tif (age < 18) {\n\t\t\tSystem.out.println(\"Access denied - You are not old enough!\");\n\n\t\t// If age is greater than, or equal to, 18, print \"access granted\"\n\t} else {\n\t\t\tSystem.out.println(\"Access granted - You are old enough!\");\n\t\t}\n\n\t}\n\n\tpublic static void main(String[] args) {\n\t\t checkAge(20); // Call the checkAge method and pass along an age of 20\n\t}\n}\n\n// Outputs \"Access granted - You are old enough!\""
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Java Return",
+          "description": "Learn how to use the return a variable",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Return Values",
+              "description": "n the previous page, we used the void keyword in all examples (like static void myMethod(int x)), which indicates that the method should not return a value.\n\nIf you want the method to return a value, you can use a primitive data type (such as int, char, etc.) instead of void, and use the return keyword inside the method:",
+              "code": "public class Main {\n\tstatic int myMethod(int x) {\n\t\treturn 5 + x;\n\t}\n\n\tpublic static void main(String[] args) {\n\t\tSystem.out.println(myMethod(3));\n\t}\n}\n// Outputs 8 (5 + 3)"
+            },
+            {
+              "title": "Use two parameters",
+              "description": "This example returns the sum of a method's two parameters:",
+              "code": "public class Main {\n\tstatic int myMethod(int x, int y) {\n\t\treturn x + y;\n\t}\n\n\tpublic static void main(String[] args) {\n\t\tSystem.out.println(myMethod(5, 3));\n\t}\n}\n// Outputs 8 (5 + 3)"
+            }, {
+              "title": "note",
+              "description": "Note that when you are working with multiple parameters, the method call must have the same number of arguments as there are parameters, and the arguments must be passed in the same order."
+            }, {
+              "title": "Practical Example",
+              "description": "Here is a simple and fun \"game example\" using a method that returns a value, to show the double of the numbers 1 through 5 (using a for loop):",
+              "code": "public class Main {\n\t// Method that doubles the number\n\tstatic int doubleGame(int x) {\n\t\treturn x * 2;\n\t}\n\n\tpublic static void main(String[] args) {\n\t\tfor (int i = 1; i <= 5; i++) {\n\t\t\tSystem.out.println(\"Double of \" + i + \" is \" + doubleGame(i));\n\t\t}\n\t}\n}"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Java Method Overloading",
+          "description": "Create a multiple methods can have the same name",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Method Overloading",
+              "description": "With method overloading, multiple methods can have the same name with different parameters: \n\nConsider the following example, which has two methods that add numbers of different type:",
+              "code": "public class Main {\n\tstatic int plusMethodInt(int x, int y) {\n\t\treturn x + y;\n}\n\n\tstatic double plusMethodDouble(double x, double y) {\n\t\treturn x + y;\n}\n\n\tpublic static void main(String[] args) {\n\t\tint myNum1 = plusMethodInt(8, 5);\n\t\tdouble myNum2 = plusMethodDouble(4.3, 6.26);\n\t\tSystem.out.println(\"int: \" + myNum1);\n\t\tSystem.out.println(\"double: \" + myNum2);\n\t}\n}"
+            },
+            {
+              "title": "Overload one method",
+              "description": "Instead of defining two methods that should do the same thing, it is better to overload one.\n\nIn the example below, we overload the plusMethod method to work for both int and double:",
+              "code": "public class Main {\n\tstatic int plusMethod(int x, int y) {\n\t\treturn x + y;\n}\n\n\tstatic double plusMethod(double x, double y) {\n\t\treturn x + y;\n}\n\n\tpublic static void main(String[] args) {\n\t\tint myNum1 = plusMethod(8, 5);\n\t\tdouble myNum2 = plusMethod(4.3, 6.26);\n\t\tSystem.out.println(\"int: \" + myNum1);\n\t\tSystem.out.println(\"double: \" + myNum2);\n\t}\n}"
+            }, {
+              "title": "note",
+              "description": "Note: Multiple methods can have the same name as long as the number and/or type of parameters are different."
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Java Scope",
+          "description": "In Java, variables are only accessible inside the region where they are created. This is called scope",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Method Scope",
+              "description": "Variables declared directly inside a method are available anywhere in the method following the line of code in which they were declared:",
+              "code": "public class Main {\n\tpublic static void main(String[] args) {\n\n\t\t// Code here CANNOT use x\n\n\t\tint x = 100;\n\n\t\t// Code here CAN use x\n\t\tSystem.out.println(x);\n\t}\n}"
+            },
+            {
+              "title": "Block Scope",
+              "description": "A block of code refers to all of the code between curly braces { }.\n\nVariables declared inside a block of code are only accessible by the code between the curly braces, and only after the line in which the variable was declared:",
+              "code":  "public class Main {\n\tpublic static void main(String[] args) {\n\n\t\t// Code here CANNOT use x\n\n\t\t{ // This is a block\n\n\t\t\t// Code here CANNOT use x\n\n\t\t\tint x = 100;\n\n\t\t\t// Code here CAN use x\n\t\t\tSystem.out.println(x);\n\n\t\t} // The block ends here\n\n\t\t// Code here CANNOT use x\n\n\t}\n}"
+            }, {
+              "title": "note",
+              "description": "A block of code can stand alone, or be part of an if, while, or for statement. In a for loop, the variable declared in the loop header (like int i = 0) only exists inside the loop."
+            }, {
+              "title": "Loop Scope",
+              "description": "Variables declared inside a for loop only exist inside the loop:",
+              "code": "public class Main {\n\tpublic static void main(String[] args) {\n\n\t\tfor (int i = 0; i < 5; i++) {\n\t\t\tSystem.out.println(i); // i is accessible here\n\t\t}\n\n\t\t// i is NOT accessible here\n\t}\n}"
+            },{
+              "title": "Class Scope",
+              "description": "Variables declared inside a class but outside any method have class scope (also called fields). These variables can be accessed by all methods in the class:",
+              "code": "public class Main {\n\tint x = 5; // Class variable\n\n\tpublic static void main(String[] args) {\n\t\tMain myObj = new Main();\n\t\tSystem.out.println(myObj.x); // Accessible here\n\t}\n}"
+            },
+            {
+              "title": "note",
+              "description": "Note: You will learn more about classes and objects in the Java OOP chapters."
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "title": "Java Recursion",
+          "description": "It is a technique of making a function call itself.",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java Recursion",
+              "description": "Recursion is the technique of making a function call itself. This technique provides a way to break complicated problems down into simpler problems which are easier to solve.\n\nRecursion may be a bit difficult to understand. The best way to figure out how it works is to experiment with it."
+            },
+            {
+              "title": "Recursion Example",
+              "description": "Adding two numbers together is easy to do, but adding a range of numbers is more complicated. In the following example, recursion is used to add a range of numbers together by breaking it down into the simple task of adding two numbers:",
+              "code": "public class Main {\n\tpublic static int sum(int k) {\n\t\tif (k > 0) {\n\t\t\treturn k + sum(k - 1);\n\t\t} else {\n\t\t\treturn 0;\n\t\t}\n\t}\n\n\tpublic static void main(String[] args) {\n\t\tint result = sum(10);\n\t\tSystem.out.println(result);\n\t}\n}"
+            }, {
+              "title": "Example Explained",
+              "description": "When the sum() method is called, it adds parameter k to the sum of all numbers smaller than k and returns the result. When k becomes 0, the method just returns 0. When running, the program follows these steps: \n\n\t10 + sum(9)\n\t10 + ( 9 + sum(8) )\n\t10 + ( 9 + ( 8 + sum(7) ) )\n\t...\n\t10 + 9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1 + sum(0)\n\t10 + 9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1 + 0\n\nSince the method does not call itself when k is 0, the program stops there and returns the result."
+            }, {
+              "title": "Halting Condition",
+              "description": "Just as loops can run into the problem of infinite looping, recursive methods can run into the problem of infinite recursion. Infinite recursion is when the method never stops calling itself. Every recursive method should have a halting condition, which is the condition where the method stops calling itself. In the previous example, the halting condition is when the parameter k becomes 0.\n\nIt is helpful to see a variety of different examples to better understand the concept. In this example, the method adds a range of numbers between a start and an end. The halting condition for this recursive method is when end is not greater than start:",
+              "code": "//Use recursion to add all numbers from 5 to 10 (5+6+7+8+9+10):\n\npublic class Main {\n\tpublic static int sum(int start, int end) {\n\t\tif (end > start) {\n\t\t\treturn end + sum(start, end - 1);\n\t\t} else {\n\t\t\treturn end;\n\t\t}\n\t}\n\n\tpublic static void main(String[] args) {\n\t\tint result = sum(5, 10);\n\t\t System.out.println(result);\n\t}\n}"
+            },
+            {
+              "title": "note",
+              "description": "Be careful with recursion: it's easy to accidentally write a method that never stops or uses too much memory. But when written correctly, recursion can be both efficient and elegant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Object-Oriented Programming(OOP)",
+      "description": "Focuses on OOP concepts like classes, objects, inheritance, and polymorphism.",
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Java OOP",
+          "description": "OOP stands for Object-Oriented Programming. You will learn how to maintain and reuse your code.",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java - What is OOP?",
+              "description": "OOP stands for Object-Oriented Programming.\n\nProcedural programming is about writing procedures or methods that perform operations on the data, while object-oriented programming is about creating objects that contain both data and methods.\n\nObject-oriented programming has several advantages over procedural programming:\n\n\t•  OOP is faster and easier to execute\n\t•  OOP provides a clear structure for the programs\n\t•  OOP helps to keep the Java code DRY \"Don't Repeat Yourself\", and makes the code easier to maintain, modify and debug\n\t•  OOP makes it possible to create full reusable applications with less code and shorter development time\nTip: The \"Don't Repeat Yourself\" (DRY) principle is about reducing the repetition of code. You should extract out the codes that are common for the application, and place them at a single place and reuse them instead of repeating it."
+            },
+            {
+              "title": "Java - What are Classes and Objects?",
+              "description": "Classes and objects are the two main aspects of object-oriented programming.\n\nLook at the following illustration to see the difference between class and objects: \n\nclass \t\tobjects\nFruit\t\tApple\n\t\tBanana\n\t\tMango \n\nSo, a class is a template for objects, and an object is an instance of a class.\n\nWhen the individual objects are created, they inherit all the variables and methods from the class.\n\nYou will learn much more about classes and objects in the next chapter."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Java Classes and Objects",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "description": "In this lesson, you will learn to create classes and objects",
+          "subtopics": [
+            {
+              "title": "Java Classes/Objects",
+              "description": "Java is an object-oriented programming language.\n\nEverything in Java is associated with classes and objects, along with its attributes and methods. For example: in real life, a car is an object. The car has attributes, such as weight and color, and methods, such as drive and brake.\n\nA Class is like an object constructor, or a \"blueprint\" for creating objects.\n\n"
+            },
+            {
+              "title": "Create a Class",
+              "description": "To create a class, use the keyword class.\n\nIn this example, we create a class named \"Main\" with a variable x:",
+              "syntax": "public class Main \n\tint x = 1;"
+            },
+            {
+              "title": "note",
+              "description": "Remember from the Java Syntax chapter that a class should always start with an uppercase first letter, and that the name of the java file should match the class name."
+            },  {
+              "title": "Create an Object",
+              "description": "In Java, an object is created from a class. We have already created the class named Main, so now we can use this to create objects.\n\nTo create an object of Main, specify the class name, followed by the object name, and use the keyword new:",
+              "code": "// Create an object called \"myObj\" and print the value of x:\n\npublic class Main {\n\t  int x = 5;\n\n\t  public static void main(String[] args) {\n\t\t    Main myObj = new Main();\n\t    System.out.println(myObj.x);\n\t  }\n}"
+            },{
+              "title": "Multiple Objects",
+              "description": "You can create multiple objects of one class",
+              "code": "// Create two objects of Main:\n\npublic class Main {\n\t  int x = 5;\n\n\t  public static void main(String[] args) {\n\t\t    Main myObj1 = new Main();  // Object 1\n\t    Main myObj2 = new Main();  // Object 2\n\t\t    System.out.println(myObj1.x);\n\t\t    System.out.println(myObj2.x);\n\t  }\n}"
+            },{
+              "title": "Using Multiple Classes",
+              "description": "You can also create an object of a class and access it in another class. This is often used for better organization of classes (one class has all the attributes and methods, while the other class holds the main() method (code to be executed)).\n\nRemember that the name of the java file should match the class name. In this example, we have created two files in the same directory/folder:\n\n\tMain.java\n\tSecond.java",
+              "syntax": "public class Main {\n\tpublic static void main(String[] args) {\n\t \tMain myObj = new Main();\n\t \tSystem.out.println(myObj.x);\n\t } \n} \n\n\nclass Second {\n\tint x = 5;\n}"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Java Class Attribute",
+          "description": "What is attribute?",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java Class Attributes",
+              "description": "In the previous chapter, we used the term \"variable\" for x in the example (as shown below). It is actually an attribute of the class. Or you could say that class attributes are variables within a class:",
+              "syntax": "// Create a class called \"Main\" with two attributes: x and y:\n\npublic class Main {\n  int x = 5;\n  int y = 3;\n}"
+            },
+            {
+              "title": "note",
+              "description": "Another term for class attributes is fields."
+            },{
+              "title": "Accessing Attribute",
+              "description": "You can access attributes by creating an object of the class, and by using the dot syntax (.):\n\nThe following example will create an object of the Main class, with the name myObj. We use the x attribute on the object to print its value",
+              "code": "public class Main {\n\tint x = 5;\n\n\tpublic static void main(String[] args) {\n\t\tMain myObj = new Main();\n\t\tSystem.out.println(myObj.x);\n\t}\n}"
+            }, {
+              "title": "Modify Attributes",
+              "description": "You can also modify attribute values:",
+              "code": "// Set the value of x to 40:\n\npublic class Main {\n\tint x;\n\n\tpublic static void main(String[] args) {\n\t\tMain myObj = new Main();\n\t\tmyObj.x = 40;\n\t\tSystem.out.println(myObj.x);\n\t}\n}"
+            }, {
+              "title": "Override existing values",
+              "code": "public class Main {\n\tint x = 10;\n\n\tpublic static void main(String[] args) {\n\t\t Main myObj = new Main();\n\t\tmyObj.x = 25; // x is now 25\n\t\t System.out.println(myObj.x);\n\t}\n}"
+            }, {
+              "title": "final",
+              "description": "If you don't want the ability to override existing values, declare the attribute as final:",
+              "code": "public class Main {\n\tfinal int x = 10;\n\n\tpublic static void main(String[] args) {\n \t\tMain myObj = new Main();\n\t\tmyObj.x = 25; // will generate an error: cannot assign a value to a final variable\n\t\t System.out.println(myObj.x);\n\t}\n}"
+            }, {
+              "title": "note",
+              "description": "The final keyword is useful when you want a variable to always store the same value, like PI (3.14159...).\n\nThe final keyword is called a \"modifier\". You will learn more about these in the Java Modifiers Chapter."
+            }, {
+              "title": "Multiple Objects",
+              "description": "If you create multiple objects of one class, you can change the attribute values in one object, without affecting the attribute values in the other:",
+              "code": "public class Main {\n  int x = 5;\n\n  public static void main(String[] args) {\n    Main myObj1 = new Main();  // Object 1\n    Main myObj2 = new Main();  // Object 2\n    myObj2.x = 25;\n    System.out.println(myObj1.x);  // Outputs 5\n    System.out.println(myObj2.x);  // Outputs 25\n  }\n}"
+            }, {
+              "title": "Multiple Attributes",
+              "description": "You can specify as many attributes as you want:",
+              "code": "public class Main {\n  String fname = \"John\";\n  String lname = \"Doe\";\n  int age = 24;\n\n  public static void main(String[] args) {\n    Main myObj = new Main();\n    System.out.println(\"Name: \" + myObj.fname + \" \" + myObj.lname);\n    System.out.println(\"Age: \" + myObj.age);\n  }\n}"
+            }, {
+              "title": "note",
+              "description": "The next chapter will teach you how to create class methods and how to access them with objects."
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Java Class Methods",
+          "description": "Used to perform certain actions",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java Class Methods",
+              "description": "You learned from the Java Methods chapter that methods are declared within a class, and that they are used to perform certain actions:",
+              "syntax": "// Create a method named myMethod() in Main: public class Main {\n  static void myMethod() {\n    System.out.println(\"Hello World!\");\n  }\n}"
+            },
+            {
+              "title": "Access Method",
+              "description": "myMethod() prints a text (the action), when it is called. To call a method, write the method's name followed by two parentheses () and a semicolon;",
+              "code": "// Inside main, call myMethod():\n\npublic class Main {\n  static void myMethod() {\n    System.out.println(\"Hello World!\");\n  }\n\n  public static void main(String[] args) {\n    myMethod();\n  }\n}\n\n// Outputs \"Hello World!\""
+            },{
+              "title": "Access Methods With an Object",
+              "description": "Create a Car object named myCar. Call the fullThrottle() and speed() methods on the myCar object, and run the program:",
+              "code": "// Create a Main class\npublic class Main {\n \n  // Create a fullThrottle() method\n  public void fullThrottle() {\n    System.out.println(\"The car is going as fast as it can!\");\n  }\n\n  // Create a speed() method and add a parameter\n  public void speed(int maxSpeed) {\n    System.out.println(\"Max speed is: \" + maxSpeed);\n  }\n\n  // Inside main, call the methods on the myCar object\n  public static void main(String[] args) {\n    Main myCar = new Main();   // Create a myCar object\n    myCar.fullThrottle();      // Call the fullThrottle() method\n    myCar.speed(200);          // Call the speed() method\n  }\n}\n\n// The car is going as fast as it can!\n// Max speed is: 200"
+            },{
+              "title": "Example explained",
+              "description": "1) We created a custom Main class with the class keyword.\n\n2) We created the fullThrottle() and speed() methods in the Main class.\n\n3) The fullThrottle() method and the speed() method will print out some text, when they are called.\n\n4) The speed() method accepts an int parameter called maxSpeed - we will use this in 8).\n\n5) In order to use the Main class and its methods, we need to create an object of the Main Class.\n\n6) Then, go to the main() method, which you know by now is a built-in Java method that runs your program (any code inside main is executed).\n\n7) By using the new keyword we created an object with the name myCar.\n\n8) Then, we call the fullThrottle() and speed() methods on the myCar object, and run the program using the name of the object (myCar), followed by a dot (.), followed by the name of the method (fullThrottle(); and speed(200);). Notice that we add an int parameter of 200 inside the speed() method."
+            },{
+              "title": "note",
+              "description": "Remember that..\nThe dot (.) is used to access the object's attributes and methods.\n\nTo call a method in Java, write the method name followed by a set of parentheses (), followed by a semicolon (;).\n\nA class must have a matching filename (Main and Main.java)."
+            }, {
+              "title": "Using Multiple Classes",
+              "description": "Like we specified in the Classes chapter, it is a good practice to create an object of a class and access it in another class.\n\nRemember that the name of the java file should match the class name. In this example, we have created two files in the same directory:\n\nMain.java\nSecond.java",
+              "code": "public class Main {\n  public void fullThrottle() {\n    System.out.println(\"The car is going as fast as it can!\");\n  }\n\n  public void speed(int maxSpeed) {\n    System.out.println(\"Max speed is: \" + maxSpeed);\n  }\n}"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Java Constructors",
+          "description": "A special method in Java",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java Constructors",
+              "description": "A constructor in Java is a special method that is used to initialize objects.\n\nThe constructor is called when an object of a class is created.\n\nIt can be used to set initial values for object attributes:",
+              "code": "// Create a Main class\npublic class Main {\n  int x;  // Create a class attribute\n\n  // Create a class constructor for the Main class\n  public Main() {\n    x = 5;  // Set the initial value for the class attribute x\n  }\n\n  public static void main(String[] args) {\n    Main myObj = new Main(); // Create an object of class Main (This will call the constructor)\n    System.out.println(myObj.x); // Print the value of x\n  }\n}\n\n// Outputs 5"
+            },
+            {
+              "title": "note",
+              "description": "Note that the constructor name must match the class name, and it cannot have a return type (like void).\n\nAlso note that the constructor is called when the object is created.\n\nAll classes have constructors by default: if you do not create a class constructor yourself, Java creates one for you. However, then you are not able to set initial values for object attributes."
+            },{
+              "title": "Constructor Parameters",
+              "description": "Constructors can also take parameters, which is used to initialize attributes.\n\nThe following example adds an int y parameter to the constructor. Inside the constructor we set x to y (x=y). When we call the constructor, we pass a parameter to the constructor (5), which will set the value of x to 5:",
+              "code": "public class Main {\n  int x;\n\n  public Main(int y) {\n    x = y;\n  }\n\n  public static void main(String[] args) {\n    Main myObj = new Main(5);\n    System.out.println(myObj.x);\n  }\n}\n\n// Outputs 5"
+            },{
+              "description": "You can have as many parameters as you want:",
+              "code": "public class Main {\n  int modelYear;\n  String modelName;\n\n  public Main(int year, String name) {\n    modelYear = year;\n    modelName = name;\n  }\n\n  public static void main(String[] args) {\n    Main myCar = new Main(1969, \"Mustang\");\n    System.out.println(myCar.modelYear + \" \" + myCar.modelName);\n  }\n}\n\n// Outputs 1969 Mustang"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "title": "Java this",
+          "description": "It refers to the current object",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java this Keyword",
+              "description": "The this keyword in Java refers to the current object in a method or constructor.\n\nThe this keyword is often used to avoid confusion when class attributes have the same name as method or constructor parameters."
+            }, {
+              "title": "Accessing Class Attributes",
+              "description": "Sometimes a constructor or method has a parameter with the same name as a class variable. When this happens, the parameter temporarily hides the class variable inside that method or constructor.\n\nTo refer to the class variable and not the parameter, you can use the this keyword:",
+              "code": "public class Main {\n  int x;  // Class variable x\n\n  // Constructor with one parameter x\n  public Main(int x) {\n    this.x = x; // refers to the class variable x\n  }\n\n  public static void main(String[] args) {\n    // Create an object of Main and pass the value 5 to the constructor\n    Main myObj = new Main(5);\n    System.out.println(\"Value of x = \" + myObj.x);\n  }\n}"
+            },
+            {
+              "title": "note",
+              "description": "Tip: Think of this.x = x; as: \"this.x (the class variable) gets the value of x (the parameter).\"\n\nWithout this, the code above x = x; would set the parameter x equal to itself, and the class variable would stay uninitialized (0)."
+            },{
+              "title": "Calling a Constructor from Another Constructor",
+              "description": "You can also use this() to call another constructor in the same class.\n\nThis is useful when you want to provide default values or reuse initialization code instead of repeating it.",
+              "code": "public class Main {\n  int modelYear;\n  String modelName;\n\n  // Constructor with one parameter\n  public Main(String modelName) {\n    // Call the two-parameter constructor to reuse code and set a default year    \n    this(2020, modelName);\n  }\n\n  // Constructor with two parameters\n  public Main(int modelYear, String modelName) {\n    // Use 'this' to assign values to the class variables\n    this.modelYear = modelYear;\n    this.modelName = modelName;\n  }\n\n  // Method to print car information\n  public void printInfo() {\n    System.out.println(modelYear + \" \" + modelName);\n  }\n\n  public static void main(String[] args) {\n    // Create a car with only model name (uses default year)\n    Main car1 = new Main(\"Corvette\");\n\n    // Create a car with both model year and name\n    Main car2 = new Main(1969, \"Mustang\");\n\n    car1.printInfo();\n    car2.printInfo();\n  }\n}"
+            },{
+              "title": "note",
+              "description": "Note: The call to this() must be the first statement inside the constructor."
+            },{
+              "title": "When to use this?",
+              "description": "\t• When a constructor or method has a parameter with the same name as a class variable, use this to update the class variable correctly.\n\t• To call another constructor in the same class and reuse code."
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "title": "Java Modifiers",
+          "description": "Learn the different modifier",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Modifiers",
+              "description": "By now, you are quite familiar with the public keyword that appears in almost all of our examples:\n\nThe public keyword is an access modifier, meaning that it is used to set the access level for classes, attributes, methods and constructors.\n\nWe divide modifiers into two groups:\n\n• Access Modifiers - controls the access level\n• Non-Access Modifiers - do not control access level, but provides other functionality"
+            }, {
+              "title": "Access Modifiers",
+              "description": "For classes, you can use either public or default:",
+              "points": [
+                {
+                  "title": "public",
+                  "description": "The class is accessible by any other class"
+                }, {
+                  "title": "default",
+                  "description": "The class is only accessible by classes in the same package. This is used when you don't specify a modifier. You will learn more about packages in the Packages chapter"
+                }
+              ]
+            },
+            {
+              "description": "For attributes, methods and constructors, you can use the one of the following:",
+              "points": [
+                {
+                  "title": "public",
+                  "description": "The code is accessible for all classes"
+                }, {
+                  "title": "private",
+                  "description": "The code is only accessible within the declared class"
+                }, {
+                  "title": "default",
+                  "description": "The code is only accessible in the same package. This is used when you don't specify a modifier. You will learn more about packages in the Packages chapter"
+                }, {
+                  "title": "protected",
+                  "description": "The code is accessible in the same package and subclasses. You will learn more about subclasses and superclasses in the Inheritance chapter"
+                }
+              ]
+            },{
+              "title": "Public vs. Private Example",
+              "description": "In the example below, the class has one public attribute and one private attribute.\n\nThink of it like real life:\n\n• public - a public park, everyone can enter\n• private - your house key, only you can use it",
+              "code": "class Person {\n  public String name = \"John\";   // Public - accessible everywhere\n  private int age = 30;          // Private - only accessible inside this class\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    Person p = new Person();\n    System.out.println(p.name);   // Works fine\n    System.out.println(p.age);    // Error: age has private access in Person\n  }\n}"
+            },{
+              "title": "Example explained",
+              "description": "Here, name is declared as public, so it can be accessed from outside the Person class. But age is declared as private, so it can only be used inside the Person class."
+            },{
+              "title": "Non-Access Modifiers",
+              "description": "Non-access modifiers do not control visibility (like public or private), but instead add other features to classes, methods, and attributes.\n\nThe most commonly used non-access modifiers are final, static, and abstract."
+            },
+            {
+              "title": "Final",
+              "description": "If you don't want the ability to override existing attribute values, declare attributes as final:",
+              "code": "public class Main {\n  final int x = 10;\n  final double PI = 3.14;\n\n  public static void main(String[] args) {\n    Main myObj = new Main();\n    myObj.x = 50; // will generate an error: cannot assign a value to a final variable\n    myObj.PI = 25; // will generate an error: cannot assign a value to a final variable\n    System.out.println(myObj.x);\n  }\n}"
+            },{
+              "title": "Static",
+              "description": "A static method belongs to the class, not to any specific object. This means you can call it without creating an object of the class.",
+              "code": "// A simple example showing how to call a static method directly:\n\npublic class Main {\n  // Static method\n  static void myStaticMethod() {\n    System.out.println(\"Static methods can be called without creating objects\");\n  }\n\n  // Main method\n  public static void main(String[] args) {\n    myStaticMethod();         // Call the static method\n    Main.myStaticMethod();    // Or call it using the class name\n  }\n} \n\n\n// Code from filename: Second.java\nclass Second {\n  public static void main(String[] args) {\n    // create an object of the Student class (which inherits attributes and methods from Main)\n    Student myObj = new Student();\n\n    System.out.println(\"Name: \" + myObj.fname);\n    System.out.println(\"Age: \" + myObj.age);\n    System.out.println(\"Graduation Year: \" + myObj.graduationYear);\n    myObj.study(); // call abstract method\n  }\n}"
+            },{
+              "title": "Non-Access Modifiers List",
+              "description": "For classes, you can use either final or abstract:",
+              "points": [
+                {
+                  "title": "final",
+                  "description": "The class cannot be inherited by other classes (You will learn more about inheritance in the Inheritance chapter)"
+                }, {
+                  "title": "abstract",
+                  "description": "The class cannot be used to create objects (To access an abstract class, it must be inherited from another class. You will learn more about inheritance and abstraction in the Inheritance and Abstraction chapters)"
+                }
+              ]
+            },{
+              "description": "For attributes and methods, you can use the one of the following:",
+              "points": [
+                {
+                  "title": "final",
+                  "description": "Attributes and methods cannot be overridden/modified"
+                }, {
+                  "title": "static",
+                  "description": "Attributes and methods belong to the class, not to objects. This means all objects share the same static attribute, and static methods can be called without creating objects."
+                }, {
+                  "title": "abstract",
+                  "description": "Can only be used in an abstract class, and can only be used on methods. The method does not have a body, for example abstract void run();. The body is provided by the subclass (inherited from). You will learn more about inheritance and abstraction in the Inheritance and Abstraction chapters"
+                }, {
+                  "title": "transient",
+                  "description": "Attributes and methods are skipped when serializing the object containing them"
+                }, {
+                  "title": "synchronized",
+                  "description": "Methods can only be accessed by one thread at a time"
+                }, {
+                  "title": "volatile",
+                  "description": "The value of an attribute is not cached thread-locally, and is always read from the \"main memory\""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "title": "Java Encapsulation",
+          "description": "Learn how to hide a sensitive data using Encapsulation",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Encapsulation",
+              "description": "The meaning of Encapsulation, is to make sure that \"sensitive\" data is hidden from users. To achieve this, you must:\n\n\t• declare class variables/attributes as private\n\t• provide public get and set methods to access and update the value of a private variable"
+            }, {
+              "title": "Get and Set",
+              "description": "You learned from the previous chapter that private variables can only be accessed within the same class (an outside class has no access to it). However, it is possible to access them if we provide public get and set methods.\n\nThe get method returns the variable value, and the set method sets the value.\n\nSyntax for both is that they start with either get or set, followed by the name of the variable, with the first letter in upper case:",
+              "syntax": "class Person {\n  private String name; // private = restricted access\n\n  // Getter\n  public String getName() {\n    return name;\n  }\n\n  // Setter\n  public void setName(String newName) {\n    this.name = newName;\n  }\n}"
+            },
+            {
+              "title": "Example explained",
+              "description": "The get method returns the value of the variable name.\n\nThe set method takes a parameter (newName) and assigns it to the name variable. The this keyword is used to refer to the current object.\n\nHowever, as the name variable is declared as private, we cannot access it from outside this class:",
+              "code": "class Person {\n  private String name; // private = restricted access\n\n  // Getter\n  public String getName() {\n    return name;\n  }\n\n  // Setter\n  public void setName(String newName) {\n    this.name = newName;\n  }\n}\n\n\npublic class Main {\n  public static void main(String[] args) {\n    Person myObj = new Person();\n    myObj.name = \"John\";  // error\n    System.out.println(myObj.name); // error \n  }\n}"
+            },{
+              "title": "Why Encapsulation?",
+              "description": "Better control of class attributes and methods\n\t• Class attributes can be made read-only (if you only use the get method), or write-only (if you only use the set method)\n\t• Flexible: the programmer can change one part of the code without affecting other parts\n\t• Increased security of data"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "title": "Java Packages",
+          "description": "Learn how to group related classes",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java Packages & API",
+              "description": "A package in Java is used to group related classes. Think of it as a folder in a file directory. We use packages to avoid name conflicts, and to write a better maintainable code. Packages are divided into two categories:\n\n\t• Built-in Packages (packages from the Java API)\n\t• User-defined Packages (create your own packages)"
+            }, {
+              "title": "Built-in Packages",
+              "description": "The Java API is a library of prewritten classes, that are free to use, included in the Java Development Environment.\n\nThe library contains components for managing input, database programming, and much much more. The complete list can be found at Oracles website: https://docs.oracle.com/javase/8/docs/api/.\n\nThe library is divided into packages and classes. Meaning you can either import a single class (along with its methods and attributes), or a whole package that contain all the classes that belong to the specified package.\n\nTo use a class or a package from the library, you need to use the import keyword:"
+            },
+            {
+              "title": "Import a Class",
+              "description": "If you find a class you want to use, for example, the Scanner class, which is used to get user input, write the following code:",
+              "syntax": "import java.util.Scanner;"
+            },{
+              "description": "In the example above, java.util is a package, while Scanner is a class of the java.util package.\n\nTo use the Scanner class, create an object of the class and use any of the available methods found in the Scanner class documentation. In our example, we will use the nextLine() method, which is used to read a complete line:",
+              "code": "// Using the Scanner class to get user input:\n\nimport java.util.Scanner;\n\nclass Main {\n  public static void main(String[] args) {\n    Scanner myObj = new Scanner(System.in);\n    System.out.println(\"Enter username\");\n\n    String userName = myObj.nextLine();\n    System.out.println(\"Username is: \" + userName);\n  }\n}"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "title": "Java Inheritance",
+          "description": "Learn how to inherit attributes and methods from one class to another.",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java Inheritance (Subclass and Superclass)",
+              "description": "In Java, it is possible to inherit attributes and methods from one class to another. We group the \"inheritance concept\" into two categories:\n\n\t• subclass (child) - the class that inherits from another class\n\t• superclass (parent) - the class being inherited from\nTo inherit from a class, use the extends keyword.\n\nIn the example below, the Car class (subclass) inherits the attributes and methods from the Vehicle class (superclass):",
+              "code": "class Vehicle {\n  protected String brand = \"Ford\";        // Vehicle attribute\n  public void honk() {                    // Vehicle method\n    System.out.println(\"Tuut, tuut!\");\n  }\n}\n\nclass Main extends Vehicle {\n  private String modelName = \"Mustang\";    // Car attribute\n  public static void main(String[] args) {\n\n    // Create a myCar object\n    Main myCar = new Main();\n\n    // Call the honk() method (from the Vehicle class) on the myCar object\n    myCar.honk();\n\n    // Display the value of the brand attribute (from the Vehicle class) and the value of the modelName from the Car class\n    System.out.println(myCar.brand + \" \" + myCar.modelName);\n  }\n}"
+            }, {
+              "title": "note",
+              "description": "Did you notice the protected modifier in Vehicle?\n\nWe set the brand attribute in Vehicle to a protected access modifier. If it was set to private, the Car class would not be able to access it.\n\nWhy And When To Use \"Inheritance\"?\n- It is useful for code reusability: reuse attributes and methods of an existing class when you create a new class.\n\nTip: Also take a look at the next chapter, Polymorphism, which uses inherited methods to perform different tasks."
+            },
+            {
+              "title": "The final Keyword",
+              "description":"If you don't want other classes to inherit from a class, use the final keyword:,",
+              "syntax": "// If you try to access a final class, Java will generate an error:\n\nfinal class Vehicle {\n  ...\n}\n\nclass Car extends Vehicle {\n  ...\n}"
+            },{
+              "description": "In the example above, java.util is a package, while Scanner is a class of the java.util package.\n\nTo use the Scanner class, create an object of the class and use any of the available methods found in the Scanner class documentation. In our example, we will use the nextLine() method, which is used to read a complete line:",
+              "code": "// Using the Scanner class to get user input:\n\nimport java.util.Scanner;\n\nclass Main {\n  public static void main(String[] args) {\n    Scanner myObj = new Scanner(System.in);\n    System.out.println(\"Enter username\");\n\n    String userName = myObj.nextLine();\n    System.out.println(\"Username is: \" + userName);\n  }\n}"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "title": "Java Polymorphism",
+          "description": "Polymorphism means \"many forms\"",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java Polymorphism",
+              "description": "Polymorphism means \"many forms\", and it occurs when we have many classes that are related to each other by inheritance.\n\nLike we specified in the previous chapter; Inheritance lets us inherit attributes and methods from another class. Polymorphism uses those methods to perform different tasks. This allows us to perform a single action in different ways.\n\nFor example, think of a superclass called Animal that has a method called animalSound(). Subclasses of Animals could be Pigs, Cats, Dogs, Birds - And they also have their own implementation of an animal sound (the pig oinks, and the cat meows, etc.):",
+              "syntax": "class Animal {\n  public void animalSound() {\n    System.out.println(\"The animal makes a sound\");\n  }\n}\n\nclass Pig extends Animal {\n  public void animalSound() {\n    System.out.println(\"The pig says: wee wee\");\n  }\n}\n\nclass Dog extends Animal {\n  public void animalSound() {\n    System.out.println(\"The dog says: bow wow\");\n  }\n}"
+            }, {
+              "title": "note",
+              "description": "Remember from the Inheritance chapter that we use the extends keyword to inherit from a class."
+            },
+            {
+              "title": "Example",
+              "description":"Now we can create Pig and Dog objects and call the animalSound() method on both of them:",
+              "code": "class Animal {\n  public void animalSound() {\n    System.out.println(\"The animal makes a sound\");\n  }\n}\n\nclass Pig extends Animal {\n  public void animalSound() {\n    System.out.println(\"The pig says: wee wee\");\n  }\n}\n\nclass Dog extends Animal {\n  public void animalSound() {\n    System.out.println(\"The dog says: bow wow\");\n  }\n}\n\nclass Main {\n  public static void main(String[] args) {\n    Animal myAnimal = new Animal();  // Create a Animal object\n    Animal myPig = new Pig();  // Create a Pig object\n    Animal myDog = new Dog();  // Create a Dog object\n    myAnimal.animalSound();\n    myPig.animalSound();\n    myDog.animalSound();\n  }\n}"
+            },{
+              "title": "note",
+              "description": "Why And When To Use \"Inheritance\" and \"Polymorphism\"?\n- It is useful for code reusability: reuse attributes and methods of an existing class when you create a new class."
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "title": "Java super",
+          "description": "Used to refer to the parent class",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java super Keyword",
+              "description": "In Java, the super keyword is used to refer to the parent class of a subclass.\n\nThe most common use of the super keyword is to eliminate the confusion between superclasses and subclasses that have methods with the same name.\n\nIt can be used in two main ways:\n\n\t• To access attributes and methods from the parent class\n\t• To call the parent class constructor"
+            }, {
+              "title": "Access Parent Methods",
+              "description": "If a subclass has a method with the same name as one in its parent class, you can use super to call the parent version:",
+              "code": "class Animal {\n  public void animalSound() {\n    System.out.println(\"The animal makes a sound\");\n  }\n}\n\nclass Dog extends Animal {\n  public void animalSound() {\n    super.animalSound(); // Call the parent method\n    System.out.println(\"The dog says: bow wow\");\n  }\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    Dog myDog = new Dog();\n    myDog.animalSound();\n  }\n}"
+            },{
+              "title": "note",
+              "description": "Note: Use super when you want to call a method from the parent class that has been overridden in the child class."
+            },
+            {
+              "title": "Access Parent Attributes",
+              "description":"You can also use super to access an attribute from the parent class if they have an attribute with the same name:",
+              "code": "class Animal {\n  String type = \"Animal\";\n}\n\nclass Dog extends Animal {\n  String type = \"Dog\";\n\n  public void printType() {\n    System.out.println(super.type); // Access parent attribute\n  }\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    Dog myDog = new Dog();\n    myDog.printType();\n  }\n}"
+            },{
+              "title": "Call Parent Constructor",
+              "description": "Use super() to call the constructor of the parent class. This is especially useful for reusing initialization code.",
+              "code": "class Animal {\n  Animal() {\n    System.out.println(\"Animal is created\");\n  }\n}\n\nclass Dog extends Animal {\n  Dog() {\n    super(); // Call parent constructor\n    System.out.println(\"Dog is created\");\n  }\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    Dog myDog = new Dog();\n  }\n}"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "title": "Java Inner Classes",
+          "description": "A nested Classes",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java Inner Classes",
+              "description": "In Java, it is also possible to nest classes (a class within a class). The purpose of nested classes is to group classes that belong together, which makes your code more readable and maintainable.\n\nTo access the inner class, create an object of the outer class, and then create an object of the inner class:",
+              "code": "class OuterClass {\n  int x = 10;\n\n  class InnerClass {\n    int y = 5;\n  }\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    OuterClass myOuter = new OuterClass();\n    OuterClass.InnerClass myInner = myOuter.new InnerClass();\n    System.out.println(myInner.y + myOuter.x);\n  }\n}\n\n// Outputs 15 (5 + 10)"
+            }, {
+              "title": "Private Inner Class",
+              "description": "Unlike a \"regular\" class, an inner class can be private or protected. If you don't want outside objects to access the inner class, declare the class as private:",
+              "code": "class OuterClass {\n  int x = 10;\n\n   class InnerClass {\n    int y = 5;\n  }\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    OuterClass myOuter = new OuterClass();\n    OuterClass.InnerClass myInner = myOuter.new InnerClass();\n    System.out.println(myInner.y + myOuter.x);\n  }\n}}"
+            },{
+              "title": "Static Inner Class",
+              "description": "An inner class can also be static, which means that you can access it without creating an object of the outer class:",
+              "code": "class OuterClass {\n  int x = 10;\n\n  static class InnerClass {\n    int y = 5;\n  }\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    OuterClass.InnerClass myInner = new OuterClass.InnerClass();\n    System.out.println(myInner.y);\n  }\n}\n\n// Outputs 5"
+            },
+            {
+              "title": "note",
+              "description": "Note: just like static attributes and methods, a static inner class does not have access to members of the outer class."
+            },
+            {
+              "title": "Access Outer Class From Inner Class",
+              "description":"One advantage of inner classes, is that they can access attributes and methods of the outer class:",
+              "code": "class OuterClass {\n  int x = 10;\n\n  class InnerClass {\n    public int myInnerMethod() {\n      return x;\n    }\n  }\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    OuterClass myOuter = new OuterClass();\n    OuterClass.InnerClass myInner = myOuter.new InnerClass();\n    System.out.println(myInner.myInnerMethod());\n  }\n}\n\n// Outputs 10"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "title": "Java Abstraction",
+          "description": "A process of hiding certain details ang showing only essential information",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Abstract Classes and Methods",
+              "description": "Data abstraction is the process of hiding certain details and showing only essential information to the user.\nAbstraction can be achieved with either abstract classes or interfaces (which you will learn more about in the next chapter).\n\nThe abstract keyword is a non-access modifier, used for classes and methods:\n\n\t• Abstract class: is a restricted class that cannot be used to create objects (to access it, it must be inherited from another class).\n\n\t• Abstract method: can only be used in an abstract class, and it does not have a body. The body is provided by the subclass (inherited from).\nAn abstract class can have both abstract and regular methods:",
+              "syntax": "abstract class Animal {\n  public abstract void animalSound();\n  public void sleep() {\n    System.out.println(\"Zzz\");\n  }\n}"
+            }, {
+              "description": "To access the abstract class, it must be inherited from another class. Let's convert the Animal class we used in the Polymorphism chapter to an abstract class:"
+            },
+            {
+              "title": "note",
+              "description": "Remember from the Inheritance chapter that we use the extends keyword to inherit from a class."
+            },
+            {
+              "title": "Example",
+              "code": "// Abstract class\nabstract class Animal {\n  // Abstract method (does not have a body)\n  public abstract void animalSound();\n  // Regular method\n  public void sleep() {\n    System.out.println(\"Zzz\");\n  }\n}\n\n// Subclass (inherit from Animal)\nclass Pig extends Animal {\n  public void animalSound() {\n    // The body of animalSound() is provided here\n    System.out.println(\"The pig says: wee wee\");\n  }\n}\n\nclass Main {\n  public static void main(String[] args) {\n    Pig myPig = new Pig(); // Create a Pig object\n    myPig.animalSound();\n    myPig.sleep();\n  }\n}"
+            }, {
+              "title": "note",
+              "description": "Why And When To Use Abstract Classes and Methods?\nTo achieve security - hide certain details and only show the important details of an object.\n\nNote: Abstraction can also be achieved with Interfaces, which you will learn more about in the next chapter."
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "title": "Java Interface",
+          "description": "Another way to achieve abstraction in Java",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Interface",
+              "description": "Another way to achieve abstraction in Java, is with interfaces.\n\nAn interface is a completely \"abstract class\" that is used to group related methods with empty bodies:",
+              "syntax": "// interface\ninterface Animal {\n  public void animalSound(); // interface method (does not have a body)\n  public void run(); // interface method (does not have a body)\n}"
+            }, {
+              "description": "To access the interface methods, the interface must be \"implemented\" (kinda like inherited) by another class with the implements keyword (instead of extends). The body of the interface method is provided by the \"implement\" class:",
+              "code": "// Interface\ninterface Animal {\n  public void animalSound(); // interface method (does not have a body)\n  public void sleep(); // interface method (does not have a body)\n}\n\n// Pig \"implements\" the Animal interface\nclass Pig implements Animal {\n  public void animalSound() {\n    // The body of animalSound() is provided here\n    System.out.println(\"The pig says: wee wee\");\n  }\n  public void sleep() {\n    // The body of sleep() is provided here\n    System.out.println(\"Zzz\");\n  }\n}\n\nclass Main {\n  public static void main(String[] args) {\n    Pig myPig = new Pig();  // Create a Pig object\n    myPig.animalSound();\n    myPig.sleep();\n  }\n}"
+            },
+            {
+              "title": "note",
+              "description": "Notes on Interfaces:\n\t• Like abstract classes, interfaces cannot be used to create objects (in the example above, it is not possible to create an \"Animal\" object in the MyMainClass)\n\t• Interface methods do not have a body - the body is provided by the \"implement\" class\nOn implementation of an interface, you must override all of its methods\n\t• Interface methods are by default abstract and public\nInterface attributes are by default public, static and final\n\t• An interface cannot contain a constructor (as it cannot be used to create objects)\nWhy And When To Use Interfaces?\n1) To achieve security - hide certain details and only show the important details of an object (interface).\n\n2) Java does not support \"multiple inheritance\" (a class can only inherit from one superclass). However, it can be achieved with interfaces, because the class can implement multiple interfaces. Note: To implement multiple interfaces, separate them with a comma (see example below)."
+            },
+            {
+              "title": "Multiple Interfaces",
+              "description": "To implement multiple interfaces, separate them with a comma:",
+              "code": "interface FirstInterface {\n  public void myMethod(); // interface method\n}\n\ninterface SecondInterface {\n  public void myOtherMethod(); // interface method\n}\n\nclass DemoClass implements FirstInterface, SecondInterface {\n  public void myMethod() {\n    System.out.println(\"Some text..\");\n  }\n  public void myOtherMethod() {\n    System.out.println(\"Some other text...\");\n  }\n}\n\nclass Main {\n  public static void main(String[] args) {\n    DemoClass myObj = new DemoClass();\n    myObj.myMethod();\n    myObj.myOtherMethod();\n  }\n}"
+            }, {
+              "title": "note",
+              "description": "Why And When To Use Abstract Classes and Methods?\nTo achieve security - hide certain details and only show the important details of an object.\n\nNote: Abstraction can also be achieved with Interfaces, which you will learn more about in the next chapter."
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "title": "Java Anonymous Class",
+          "description": "A class without name",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Anonymous Class",
+              "description": "An anonymous class is a class without a name. It is created and used at the same time.\n\nYou often use anonymous classes to override methods of an existing class or interface, without writing a separate class file.\n\nHere, we create an anonymous class that extends another class and overrides its method:",
+              "code": "// Normal class\nclass Animal {\n  public void makeSound() {\n    System.out.println(\"Animal sound\");\n  }\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    // Anonymous class that overrides makeSound()\n    Animal myAnimal = new Animal() {\n      public void makeSound() {\n        System.out.println(\"Woof woof\");\n      }\n    }; // semicolon is required to end the line of code that creates the object\n\n    myAnimal.makeSound();\n  }\n}"
+            }, {
+              "title": "Anonymous Class from an Interface",
+              "description": "You can also use an anonymous class to implement an interface on the fly:",
+              "code": "// Interface\ninterface Greeting {\n  void sayHello();\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    // Anonymous class that implements Greeting\n    Greeting greet = new Greeting() {\n      public void sayHello() {\n        System.out.println(\"Hello, World!\");\n      }\n    };\n\n    greet.sayHello();\n  }\n}"
+            },
+            {
+              "title": "note",
+              "description": "When to Use Anonymous Classes?\nUse anonymous classes when you need to create a short class for one-time use. For example:\n\nOverriding a method without creating a new subclass\nImplementing an interface quickly\nPassing small pieces of behavior as objects"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "title": "Java Enums",
+          "description": "Enum is a special class",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Enums",
+              "description": "An enum is a special \"class\" that represents a group of constants (unchangeable variables, like final variables).\n\nTo create an enum, use the enum keyword (instead of class or interface), and separate the constants with a comma. Note that they should be in uppercase letters:",
+              "syntax": "enum Level {\n  LOW,\n  MEDIUM,\n  HIGH\n}"
+            }, {
+              "description": "You can access enum constants with the dot syntax:",
+              "syntax": "Level myVar = Level.MEDIUM;"
+            },
+            {
+              "title": "note",
+              "description": "Enum is short for \"enumerations\", which means \"specifically listed\"."
+            }, {
+              "title": "Enum inside a Class",
+              "description": "You can also have an enum inside a class:",
+              "code": "public class Main {\n  enum Level {\n    LOW,\n    MEDIUM,\n    HIGH\n  }\n\n  public static void main(String[] args) {\n    Level myVar = Level.MEDIUM; \n    System.out.println(myVar);\n  }\n}"
+            }, {
+              "title": "Enum in a Switch Statement",
+              "description": "Enums are often used in switch statements to check for corresponding values:",
+              "code": "enum Level {\n  LOW,\n  MEDIUM,\n  HIGH\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    Level myVar = Level.MEDIUM;\n\n    switch(myVar) {\n      case LOW:\n        System.out.println(\"Low level\");\n        break;\n      case MEDIUM:\n         System.out.println(\"Medium level\");\n        break;\n      case HIGH:\n        System.out.println(\"High level\");\n        break;\n    }\n  }\n}"
+            }, {
+              "title": "Loop Through an Enum",
+              "description": "The enum type has a values() method, which returns an array of all enum constants. This method is useful when you want to loop through the constants of an enum:",
+              "code": "enum Level {\n  LOW,\n  MEDIUM,\n  HIGH\n}\n\npublic class Main {\n  public static void main(String[] args) {\n\t\tfor(Level myVar : Level.values(){ \n\t\t\tSystem.out.println(myVar); \n\t\t}\n    }\n  }\n}"
+            },
+            {
+              "note": "note",
+              "description": "Difference between Enums and Classes\nAn enum can, just like a class, have attributes and methods. The only difference is that enum constants are public, static and final (unchangeable - cannot be overridden).\n\nAn enum cannot be used to create objects, and it cannot extend other classes (but it can implement interfaces).\n\nWhy And When To Use Enums?\nUse enums when you have values that you know aren't going to change, like month days, days, colors, deck of cards, etc."
+            },
+            {
+              "title": "Enum Constructor",
+              "description": "An enum can also have a constructor just like a class.\n\nThe constructor is called automatically when the constants are created. You cannot call it yourself.\n\nHere, each constant in the enum has a value (a string) that is set through the constructor:",
+              "code": "enum Level {\n  // Enum constants (each has its own description)\n  LOW(\"Low level\"),\n  MEDIUM(\"Medium level\"),\n  HIGH(\"High level\");\n\n  // Field (variable) to store the description text\n  private String description;\n\n  // Constructor (runs once for each constant above)\n  private Level(String description) {\n    this.description = description;\n  }\n\n  // Getter method to read the description\n  public String getDescription() {\n    return description;\n  }\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    Level myVar = Level.MEDIUM; // Pick one enum constant\n    System.out.println(myVar.getDescription()); // Prints \"Medium level\"\n  }\n}"
+            },
+            {
+              "title": "note",
+              "description": "Note: The constructor for an enum must be private. If you don't write private, Java adds it automatically."
+            },
+            {
+              "title": "Loop Through Enum with Constructor",
+              "description": "You can also loop through the constants and print their values using the values() method:",
+              "code": "enum Level {\n  LOW(\"Low Level\"),\n  MEDIUM(\"Medium Level\"),\n  HIGH(\"High Level\")\n}\n\npublic class Main {\n  public static void main(String[] args) {\n\t\tfor(Level myVar : Level.values(){ \n\t\t\tSystem.out.println(myVar + \": \" + myVar.getDescription()); \n\t\t}\n    }\n  }\n}"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "title": "Java Date and Time",
+          "description": "Java has built-in Date and Time class",
+          "time": "⌚ 15 min",
+          "level": "intermediate",
+          "subtopics": [
+            {
+              "title": "Java Dates",
+              "description": "Java does not have a built-in Date class, but we can import the java.time package to work with the date and time API. The package includes many date and time classes. For example:",
+              "points": [
+                {
+                  "title": "LocalDate",
+                  "description": "Represents a date (year, month, day (yyyy-MM-dd))"
+                }, {
+                  "title": "LocalTime",
+                  "description": "Represents a time (hour, minute, second and nanoseconds (HH-mm-ss-ns))"
+                }, {
+                  "title": "LocalDateTime",
+                  "description": "Represents both a date and a time (yyyy-MM-dd-HH-mm-ss-ns)"
+                }, {
+                  "title": "DateTimeFormatter",
+                  "description": "Formatter for displaying and parsing date-time objects"
+                }
+              ]
+            }, {
+              "title": "Display Current Date",
+              "description": "To display the current date, import the java.time.LocalDate class, and use its now() method:",
+              "code": "import java.time.LocalDate; // import the LocalDate class\n\npublic class Main {\n  public static void main(String[] args) {\n    LocalDate myObj = LocalDate.now(); // Create a date object\n    System.out.println(myObj); // Display the current date\n  }\n}"
+            },
+            {
+              "title": "Display Current Time",
+              "description": "To display the current time (hour, minute, second, and nanoseconds), import the java.time.LocalTime class, and use its now() method:",
+              "code": "import java.time.LocalTime; // import the LocalTime class\n\npublic class Main {\n  public static void main(String[] args) {\n    LocalTime myObj = LocalTime.now();\n    System.out.println(myObj);\n  }\n}"
+            },
+            {
+              "title": "Display Current Date and Time",
+              "description": "To display the current date and time, import the java.time.LocalDateTime class, and use its now() method:",
+              "code": "import java.time.LocalDateTime; // import the LocalDateTime class\n\npublic class Main {\n  public static void main(String[] args) {\n    LocalDateTime myObj = LocalDateTime.now();\n    System.out.println(myObj);\n  }\n}"
+            }, {
+              "title": "Formatting Date and Time",
+              "description": "The \"T\" in the example above is used to separate the date from the time. You can use the DateTimeFormatter class with the ofPattern() method in the same package to format or parse date-time objects. The following example will remove both the \"T\" and nanoseconds from the date-time:",
+              "code": "import java.time.LocalDateTime; // Import the LocalDateTime class\nimport java.time.format.DateTimeFormatter; // Import the DateTimeFormatter class\n\npublic class Main {\n  public static void main(String[] args) {\n    LocalDateTime myDateObj = LocalDateTime.now();\n    System.out.println(\"Before formatting: \" + myDateObj);\n    DateTimeFormatter myFormatObj = DateTimeFormatter.ofPattern(\"dd-MM-yyyy HH:mm:ss\");\n\n    String formattedDate = myDateObj.format(myFormatObj);\n    System.out.println(\"After formatting: \" + formattedDate);\n  }\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

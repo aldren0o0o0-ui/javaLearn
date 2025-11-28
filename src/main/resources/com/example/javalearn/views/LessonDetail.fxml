@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.javalearn.controllers.LessonDetailController"
+            prefWidth="1000" prefHeight="600">
+
+    <BorderPane AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0"
+                AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+
+        <!-- 🟦 TOP BAR -->
+        <top>
+            <HBox spacing="10" style="-fx-background-color: #2c3e50; -fx-padding: 15;">
+                <Button fx:id="backButton" text="← Back"
+                        onAction="#handleBackButton"
+                        style="-fx-background-color: #34495e; -fx-text-fill: white; -fx-font-weight: bold;-fx-background-radius: 8; -fx-padding: 6 12; -fx-cursor: hand;" />
+                <Label fx:id="lessonTitleLabel"
+                       text="Lesson Title"
+                       style="-fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;" />
+            </HBox>
+        </top>
+
+        <!-- 🟩 CENTER SCROLLABLE AREA -->
+        <center>
+            <ScrollPane fx:id="scrollPane"
+                        fitToWidth="true"
+                        hbarPolicy="NEVER"
+                        vbarPolicy="AS_NEEDED"
+                        style="-fx-background: white;">
+                <VBox fx:id="contentContainer"
+                      spacing="20"
+                      style="-fx-padding: 20;"
+                      AnchorPane.leftAnchor="0"
+                      AnchorPane.rightAnchor="0"
+                      maxWidth="Infinity">
+
+
+                <!-- 🧠 Subtopic title -->
+                    <Label fx:id="subtopicTitleLabel"
+                           text="Subtopic Title"
+                           style="-fx-font-size: 18px; -fx-font-weight: bold;"
+                           wrapText="true" />
+
+                    <!-- 📘 Subtopic description -->
+                    <Text fx:id="subtopicDescriptionText"
+                          style="-fx-font-size: 14px;"
+                          wrappingWidth="800" />
+
+                    <!-- 📍 Points -->
+                    <VBox fx:id="pointsContainer"
+                          spacing="10"
+                          style="-fx-padding: 5 0 5 0;" />
+
+                    <!-- 💻 Code area -->
+                    <VBox fx:id="codeContainer"
+                          spacing="10" visible="false"
+                          managed="false">
+                    <Label fx:id="codeExampleLabel"
+                           text="Code Example:"
+                           style="-fx-font-weight: bold;" />
+                    <TextArea fx:id="codeArea"
+                              editable="true"
+                              wrapText="false"
+                              prefHeight="200"
+                              style="-fx-control-inner-background: #1e1e1e; -fx-text-fill: #00ff99; -fx-font-family: 'Consolas'; -fx-font-size: 13px;" />
+
+                    <!-- ▶ Run Button -->
+                    <Button fx:id="runButton"
+                            text="▶ Run Code"
+                            style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 5 15;" />
+
+                    <!-- 🧾 Output -->
+                    <Label fx:id="outputLabel"
+                           text="Output:"
+                           style="-fx-font-weight: bold;" />
+                    <TextArea fx:id="outputArea"
+                              editable="false"
+                              prefHeight="150"
+                              wrapText="true"
+                              style="-fx-font-family: 'Consolas'; -fx-font-size: 13px;" />
+                    </VBox>
+                </VBox>
+            </ScrollPane>
+        </center>
+
+        <!-- 🟨 BOTTOM NAVIGATION -->
+        <bottom>
+            <HBox alignment="CENTER"
+                  spacing="12"
+                  style="-fx-background-color: #ecf0f1; -fx-padding: 10;">
+                <Button fx:id="prevButton" text="◀ Previous" onAction="#handlePreviousLesson" />
+                <Button fx:id="nextButton" text="Next ▶" onAction="#handleNextLesson" />
+            </HBox>
+        </bottom>
+    </BorderPane>
+</StackPane>
+
+

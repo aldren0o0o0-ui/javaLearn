@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import org.fxmisc.richtext.CodeArea?>
+<?import org.fxmisc.flowless.VirtualizedScrollPane?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane style="-fx-background-color: whitegray;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.javalearn.controllers.PracticeSectionController">
+
+    <children>
+        <BorderPane style="-fx-background-color: lightgray;" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+
+            <!-- TOP HEADER -->
+            <top>
+                <VBox spacing="5" style="-fx-background-color: lightgray;">
+                    <padding>
+                        <Insets bottom="20" left="20" right="20" top="20" />
+                    </padding>
+                    <Label text="Practice Area">
+                        <font><Font name="System Bold" size="20" /></font>
+                    </Label>
+                    <Label text="Apply your knowledge with hands-on coding exercises" />
+                </VBox>
+            </top>
+
+            <!-- LEFT SIDEBAR WITH SCROLL -->
+            <left>
+                <ScrollPane fitToWidth="true" hbarPolicy="NEVER" style="-fx-background-radius: 12px; -fx-background-color: white;">
+                    <content>
+                        <VBox maxWidth="300" prefWidth="250" spacing="8" style="-fx-background-color: white; -fx-background-radius: 12;">
+                            <padding>
+                                <Insets bottom="10.0" left="20.0" right="10.0" top="10.0" />
+                            </padding>
+
+                            <Label maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="25.0" prefWidth="300.0" text="Exercise">
+                        <font>
+                           <Font size="18.0" />
+                        </font></Label>
+                            <Label text="Basic" />
+                            <ComboBox fx:id="basic" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="25.0" prefWidth="300.0" promptText="Basic Problems" />
+
+                            <Label maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="25.0" prefWidth="300.0" text="Variables" />
+                            <ComboBox fx:id="variables" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="25.0" prefWidth="300.0" promptText="Learn to Solve Problems in Variables" />
+
+                            <Label maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="25.0" prefWidth="300.0" text="Control Flow" />
+                            <ComboBox fx:id="controlFlow" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="25.0" prefWidth="300.0" promptText="Know the Flow of the Program" />
+
+                            <Label maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="25.0" prefWidth="300.0" text="Loops" />
+                            <ComboBox fx:id="loops" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="25.0" prefWidth="300.0" promptText="Iterate Each Element" />
+
+                            <Label maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="25.0" prefWidth="300.0" text="Arrays" />
+                            <ComboBox fx:id="arrays" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="25.0" prefWidth="300.0" promptText="Learn Arrays" />
+
+                            <Label text="OOP" />
+                            <ComboBox fx:id="oop" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="25.0" prefWidth="300.0" promptText="Solve OOP Concepts" />
+
+                            <!-- You can add UNLIMITED more items here -->
+                        </VBox>
+                    </content>
+               <BorderPane.margin>
+                  <Insets left="20.0" />
+               </BorderPane.margin>
+                </ScrollPane>
+            </left>
+
+            <!-- CENTER CONTENT -->
+            <center>
+                <VBox spacing="15">
+                    <padding>
+                        <Insets bottom="10.0" left="10.0" right="10.0" />
+                    </padding>
+
+                    <!-- PROBLEM TITLE CARD -->
+                    <VBox prefWidth="469.0" spacing="8" style="-fx-background-color: white; -fx-background-radius: 12;">
+                        <padding>
+                            <Insets bottom="12" left="12" right="12" top="12" />
+                        </padding>
+                        <HBox spacing="10">
+                            <VBox>
+                                <Label fx:id="problemTitle" text="Hello World">
+                                    <font><Font name="System Bold" size="14" /></font>
+                                </Label>
+                                <Label fx:id="problemStatement" text="Write a Java program that prints &quot;Hello, World!&quot; to the console" />
+                            </VBox>
+
+                            <Region HBox.hgrow="ALWAYS" />
+                            <Label fx:id="problemDifficulty" style="-fx-background-color: white; -fx-background-radius: 7;" text="easy" textFill="#05a000">
+                        <padding>
+                           <Insets bottom="7.0" left="7.0" right="7.0" top="7.0" />
+                        </padding>
+                        <font>
+                           <Font name="System Bold" size="11.773585319519043" />
+                        </font></Label>
+                        </HBox>
+                    </VBox>
+
+                    <!-- TAB BUTTONS -->
+                    <HBox spacing="10">
+                        <Button fx:id="btnEditor" maxWidth="Infinity" onAction="#showEditor" style="-fx-background-radius: 12;" text="Code Editor" HBox.hgrow="ALWAYS" />
+                        <Button fx:id="btnSolution" maxWidth="Infinity" onAction="#showSolution" style="-fx-background-radius: 12;" text="Solution" HBox.hgrow="ALWAYS" />
+                    </HBox>
+
+                    <!-- EDITOR AREA -->
+                    <VBox spacing="10" VBox.vgrow="ALWAYS">
+
+                        <!-- TOOLBAR -->
+                        <HBox spacing="12" style="-fx-background-color: white; -fx-background-radius: 12;">
+                            <padding>
+                                <Insets bottom="12" left="12" right="12" top="12" />
+                            </padding>
+                            <Label text="Write Your Code" />
+
+                            <Region HBox.hgrow="ALWAYS" />
+
+                            <Button fx:id="resetBtn" onAction="#resetEditor" text="Reset" />
+                            <Button fx:id="runBtn" onAction="#runCode" text="Run Code" style="-fx-background-color: green; " textFill="white"/>
+                        </HBox>
+
+      
+                              <!-- EXPANDING TEXTAREA -->
+                              <!-- REAL RICHTEXTFX EDITOR -->
+                              <VirtualizedScrollPane fx:id="codeScroll" VBox.vgrow="ALWAYS">
+                                  <content>
+                                      <CodeArea fx:id="codeArea" stylesheets="@styles/code-area.css" />
+                                  </content>
+                              </VirtualizedScrollPane>
+                        <VBox fx:id="terminal" alignment="TOP_RIGHT" prefHeight="200.0" prefWidth="100.0">
+                            <children>
+                                <Button fx:id="closeBtn" onAction="#closebtn" alignment="CENTER_RIGHT" contentDisplay="RIGHT" mnemonicParsing="false" style="-fx-background-color: red;" text="close" textFill="WHITE">
+                                    <font>
+                                        <Font name="System Bold" size="11.773585319519043" />
+                                    </font>
+                                </Button>
+                              <TextArea fx:id="outputArea" editable="false" maxHeight="170" VBox.vgrow="ALWAYS" />
+                     </children>
+                  </VBox>
+                    </VBox>
+
+                </VBox>
+            </center>
+
+        </BorderPane>
+    </children>
+</AnchorPane>

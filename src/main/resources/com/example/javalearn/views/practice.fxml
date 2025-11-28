@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.javalearn.controllers.PracticeController"
+            style="-fx-background-color: #f4f6f8;">
+
+    <VBox spacing="15" AnchorPane.topAnchor="0" AnchorPane.leftAnchor="0"
+          AnchorPane.rightAnchor="0" AnchorPane.bottomAnchor="0">
+        <padding>
+            <Insets top="15" right="20" bottom="15" left="20"/>
+        </padding>
+
+        <!-- Header Section -->
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Java Practice"
+                   style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Label text="Level:" style="-fx-font-size: 14px;" />
+            <ComboBox fx:id="levelDropdown" prefWidth="180" promptText="Select Level"/>
+        </HBox>
+
+        <!-- Main Split Pane -->
+        <SplitPane dividerPositions="0.25" VBox.vgrow="ALWAYS">
+
+            <!-- LEFT: Topics Panel -->
+            <VBox fx:id="topicsBox" spacing="10"
+                  style="-fx-background-color: #ffffff; -fx-padding: 15; -fx-background-radius: 8;
+                         -fx-border-radius: 8; -fx-border-color: #dcdfe3;">
+                <Label text="Topics"
+                       style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #34495e;" />
+
+                <ComboBox fx:id="problemDropdown" promptText="Select Topic" maxWidth="Infinity"/>
+
+                <ListView fx:id="topicsList" VBox.vgrow="ALWAYS"
+                          style="-fx-background-color: #fafafa; -fx-border-color: #e0e0e0;
+                                 -fx-border-radius: 5; -fx-background-radius: 5;" />
+            </VBox>
+
+            <!-- RIGHT: Content / Editor Panel -->
+            <VBox fx:id="contentBox" spacing="15"
+                  style="-fx-background-color: #ffffff; -fx-padding: 20; -fx-background-radius: 8;
+                         -fx-border-radius: 8; -fx-border-color: #dcdfe3;"
+                  VBox.vgrow="ALWAYS">
+
+                <!-- Topic Title -->
+                <Label fx:id="topicTitle" text="Select a topic..."
+                       style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" />
+
+                <!-- Topic Description -->
+                <TextArea fx:id="topicDescription" wrapText="true" editable="false"
+                          prefHeight="100" VBox.vgrow="NEVER"
+                          style="-fx-background-color: #f9fafb; -fx-padding: 10; -fx-background-radius: 6;
+                                 -fx-border-radius: 6; -fx-border-color: #e0e0e0;" />
+
+                <!-- Toolbar Buttons -->
+                <HBox spacing="10">
+                    <Button fx:id="btnCodeEditor" text="Code Editor"
+                            style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold;
+                                   -fx-background-radius: 5;" />
+                    <Button fx:id="btnSolution" text="View Solution"
+                            style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-weight: bold;
+                                   -fx-background-radius: 5;" />
+                    <Button fx:id="btnRun" text="Run ▶"
+                            style="-fx-background-color: #f39c12; -fx-text-fill: white; -fx-font-weight: bold;
+                                   -fx-background-radius: 5;" />
+                    <Region HBox.hgrow="ALWAYS" />
+                    <Button fx:id="btnReset" text="Reset"
+                            style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold;
+                                   -fx-background-radius: 5;" />
+                </HBox>
+
+                <!-- Code Editor Area -->
+                <TextArea fx:id="displayArea" wrapText="true" VBox.vgrow="ALWAYS"
+                          promptText="// Write your Java code here..."
+                          style="-fx-background-color: #f9f9f9; -fx-padding: 10;
+                                 -fx-font-family: 'Consolas'; -fx-font-size: 13px;
+                                 -fx-border-color: #e0e0e0; -fx-background-radius: 6; -fx-border-radius: 6;" />
+
+                <!-- OUTPUT Container -->
+                <VBox spacing="5">
+                    <Label text="Output:"
+                           style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" />
+                    <TextArea fx:id="outputArea" editable="false" wrapText="true" prefHeight="100"
+                              style="-fx-background-color: #1e1e1e; -fx-text-fill: #00ff7f;
+                                     -fx-font-family: 'Consolas'; -fx-font-size: 13px;
+                                     -fx-background-radius: 6; -fx-border-radius: 6;
+                                     -fx-border-color: #2c3e50;" />
+                </VBox>
+
+            </VBox>
+        </SplitPane>
+    </VBox>
+</AnchorPane>
